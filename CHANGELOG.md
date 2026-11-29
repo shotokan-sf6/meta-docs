@@ -2,6 +2,11 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-11-29 (observations obs-0044 and obs-0045, meta recount on 400 sets)
+- obs-0044: recount on 400 finished sets: the same gaps hold (damage per press 86%, counter hits 74%); Adaptability 64%; Fundamentalist wins 72% of player-sets; predictions 69% of 259 against 66% for the higher-MR player; the confidence split from obs-0042 recounted (High 38 of 40); all ten notable players land more counter hits and corner more.
+- obs-0045: 2BASSA (Cammy / Juri, flagged notable) over 41 sets: wins came with fewer mid-range counter hits taken and twice the anti-airs; Elena on Cammy 1 of 5; the loser of a set won the rematch in 6 of 9.
+- `sf6-meta-description.md` recounted on 400 complete sets (was 341): spectra notes, archetype win rates, clearest differences, prediction accuracy, notable-player summary (ten players, 2BASSA added).
+
 ## 2026-11-28 (later: obs-0043)
 - obs-0043: Kilzyou (Mai, flagged notable) against Broski: the throw count decided all five sets; Kilzyou has the highest damage per decision press of the nine notable players with five or more sets.
 - `sf6-meta-description.md`: notable-player summary updated to nine players.
