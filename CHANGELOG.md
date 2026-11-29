@@ -2,6 +2,12 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-11-28 (observations obs-0040 to obs-0042, meta recount on 341 sets)
+- obs-0040: anti-airing when free and converting whiff punishes; winners have fewer of their own whiffs punished, and 2000+ players are the ones who stop jumps.
+- obs-0041: notable players recheck with Lord JAK and Betty added (eight with five or more sets): counter hits and corner control hold for all eight, throws for seven, perfect parries, super spent and damage per press for six.
+- obs-0042: recount on 341 finished sets: Adaptability (redefined in obs-0036) now separates winners (66%); Fundamentalist wins 74% of player-sets; blind predictions 69% of 210, against 65% for the higher-MR player.
+- `sf6-meta-description.md` recounted on 341 complete sets (was 215): spectra notes, per-game numbers, archetype win rates, prediction accuracy; new Space bullet and notable-player summary; Adaptability no longer listed as a measure to fix.
+
 ## 2026-11-27 (observations obs-0035 to obs-0039)
 - obs-0035: Space spectrum: the set winner takes more ground in 76% of sets.
 - obs-0036: Adaptability redefined (did the opponent's best first-half weapon keep working); revises obs-0008.
