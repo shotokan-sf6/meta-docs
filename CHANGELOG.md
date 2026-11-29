@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-11-28 (later: obs-0043)
+- obs-0043: Kilzyou (Mai, flagged notable) against Broski: the throw count decided all five sets; Kilzyou has the highest damage per decision press of the nine notable players with five or more sets.
+- `sf6-meta-description.md`: notable-player summary updated to nine players.
+
 ## 2026-11-28 (observations obs-0040 to obs-0042, meta recount on 341 sets)
 - obs-0040: anti-airing when free and converting whiff punishes; winners have fewer of their own whiffs punished, and 2000+ players are the ones who stop jumps.
 - obs-0041: notable players recheck with Lord JAK and Betty added (eight with five or more sets): counter hits and corner control hold for all eight, throws for seven, perfect parries, super spent and damage per press for six.
