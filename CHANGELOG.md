@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-11-30 (lethal conversion)
+- obs-0048: lethal conversion across the database (87% from 1800 MR up vs 79-80% below; counter hits dropped most; nearly half the misses meterless). obs-0049: .shog converts 73%, mostly unconfirmed counter-hit 5LP / 2MP. Meta description: new **Lethals** line.
+
 ## 2026-11-30 (burnout recount)
 - obs-0047: burnouts recounted after two analyzer fixes (end-of-game burnouts now counted; combos ending in a lethal super no longer counted as burnouts). Winners 0.58 vs losers 0.66 a game; the meta description no longer lists burnouts under "no difference".
 
