@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-11-30 (observation obs-0046, meta recount on 480 sets)
+- obs-0046: Paladin (Ryu, flagged notable) over 40 sets: lost sets are the ones where the opponent pressed, threw and jumped more; blocking-opened-up damage nearly doubles in losses; counter hits at mid range stay the main lens, as for 2BASSA; most rematches didn't turn.
+- `sf6-meta-description.md` recounted on 480 complete sets (was 400): archetype win rates, clearest differences (damage per press 732 vs 499, 85%), prediction accuracy (69% of 344; Medium 75%, High 43 of 45), notable-player summary (twelve players, Paladin and Crushing Fists added).
+
 ## 2026-11-29 (observations obs-0044 and obs-0045, meta recount on 400 sets)
 - obs-0044: recount on 400 finished sets: the same gaps hold (damage per press 86%, counter hits 74%); Adaptability 64%; Fundamentalist wins 72% of player-sets; predictions 69% of 259 against 66% for the higher-MR player; the confidence split from obs-0042 recounted (High 38 of 40); all ten notable players land more counter hits and corner more.
 - obs-0045: 2BASSA (Cammy / Juri, flagged notable) over 41 sets: wins came with fewer mid-range counter hits taken and twice the anti-airs; Elena on Cammy 1 of 5; the loser of a set won the rematch in 6 of 9.
