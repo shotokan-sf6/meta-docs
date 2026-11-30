@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-11-30 (burnout recount)
+- obs-0047: burnouts recounted after two analyzer fixes (end-of-game burnouts now counted; combos ending in a lethal super no longer counted as burnouts). Winners 0.58 vs losers 0.66 a game; the meta description no longer lists burnouts under "no difference".
+
 ## 2026-11-30 (observation obs-0046, meta recount on 480 sets)
 - obs-0046: Paladin (Ryu, flagged notable) over 40 sets: lost sets are the ones where the opponent pressed, threw and jumped more; blocking-opened-up damage nearly doubles in losses; counter hits at mid range stay the main lens, as for 2BASSA; most rematches didn't turn.
 - `sf6-meta-description.md` recounted on 480 complete sets (was 400): archetype win rates, clearest differences (damage per press 732 vs 499, 85%), prediction accuracy (69% of 344; Medium 75%, High 43 of 45), notable-player summary (twelve players, Paladin and Crushing Fists added).
