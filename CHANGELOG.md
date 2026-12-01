@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-01 (obs-0050)
+- obs-0050 (model change): neutral skips get their own damage lens (teleports are no longer jump-ins); the lethal check no longer suggests Critical Arts the attacker couldn't use. Lethal conversion 83.7% (was 83.3%). No winner-vs-loser recount: only 4 new sets since the last one.
+
 ## 2026-11-30 (lethal conversion)
 - obs-0048: lethal conversion across the database (87% from 1800 MR up vs 79-80% below; counter hits dropped most; nearly half the misses meterless). obs-0049: .shog converts 73%, mostly unconfirmed counter-hit 5LP / 2MP. Meta description: new **Lethals** line.
 
