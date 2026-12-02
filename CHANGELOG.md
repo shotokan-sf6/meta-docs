@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-01 (obs-0051)
+- obs-0051 (model change): combo carry measured to the wall behind the victim (28% of combos changed), command grabs count as throws (264 hits), and the combo efficiency model (damage, carry, oki and net per Drive and super spent). No winner-vs-loser recount: no new sets since obs-0050.
+
 ## 2026-12-01 (obs-0050)
 - obs-0050 (model change): neutral skips get their own damage lens (teleports are no longer jump-ins); the lethal check no longer suggests Critical Arts the attacker couldn't use. Lethal conversion 83.7% (was 83.3%). No winner-vs-loser recount: only 4 new sets since the last one.
 
