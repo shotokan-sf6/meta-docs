@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-02
+- sf6-meta-description.md: recounted at 549 complete sets (47 new from Enzo): archetype win rates, prediction accuracy, higher-MR baseline, Adaptability, Resource use, Cash-in, Space. No new observation: the shifts are small and in the same direction.
+
 ## 2026-12-01 (obs-0051)
 - obs-0051 (model change): combo carry measured to the wall behind the victim (28% of combos changed), command grabs count as throws (264 hits), and the combo efficiency model (damage, carry, oki and net per Drive and super spent). No winner-vs-loser recount: no new sets since obs-0050.
 
