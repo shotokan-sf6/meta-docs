@@ -2,70 +2,253 @@
 
 ## Part 1: Profile of a consistent winner
 
-This is the profile I'd expect from a player who wins most of their sets over time, against many opponents and characters. It isn't the most exciting player in any one game. It's the player whose bad nights still look like wins.
+This is the player I'd expect to win most of their sets over time, against many opponents and characters. It isn't the most exciting player in any one game. It's the player whose bad nights still look like wins.
 
-**Archetype:** Balanced, with a lean that fits their character (a grappler leans aggressive; a zoner leans fundamentalist). Confidence would be **High** after a couple of sets, because the signs stay the same from set to set.
+**Two labels (since 3 Dec 2026):**
+- **Set style:** how someone played one set (Aggressive, Balanced, Defensive or Fundamentalist). It moves from set to set.
+- **Player archetype:** pooled over 5+ sets on one character, measured against that character's average. The ten archetypes are Rushdown, Footsies Enjoyer, Space controller, Counter-puncher, Observer, Wall, Maniac, Zoner, Grappler and Balanced.
+
+**Expected player archetype:** **Footsies Enjoyer**, or **Balanced** with a lean that fits the character (a grappler leans Grappler, a zoner leans Zoner).
+- The five Footsies Enjoyer pools won 72 of 88 sets (82%), the best record of any archetype.
+- Counter-punchers come next (23 of 31, 74%). Balanced pools won 57% (152 of 265).
+- Only 42 pools exist so far (players with 5+ sets on one character), and players who play that many reviewed sets tend to be the stronger ones, so these records are hints.
+
+**Expected set style in most sets:** **Fundamentalist**. It wins 73% of its player-sets (201 of 275), against 52% for Aggressive (206 of 400), 49% for Balanced (231 of 470) and 25% for Defensive (69 of 271). Confidence in a read would be **High** after a couple of sets, because the signs stay the same from set to set.
 
 ### Spectra (1-5)
+Since 3 Dec 2026, every spectrum except Composure, Adaptability and Variety is scored against the player's character (a Cammy's jumps against other Cammys'). Those three describe one set, so they don't go into a player's profile. Figures are winner vs loser of the same set (711 complete sets, winner higher in X% of sets with a difference). Leaving .shog's sets out changes them by a point or two.
+
 | Spectrum | Expected score | Why |
 |---|---|---|
-| Temperament (defense): Impulsive ↔ Mindful | **4** | Blocks first after blockstrings and on wake-up, and acts on a delay (about 6-frame throw tech, or ~12f against staggers) instead of pressing on reversal timing. Not a 5: they still challenge with a fast button often enough that frame traps are a real risk for the attacker. (Data so far: doesn't separate, 3.2 vs 3.2 over 400 sets; what separates on wake-up is the result, not how often they block.) |
-| Temperament (offense): Impulsive ↔ Mindful | **3-4** | Uses plus frames on purpose: frame traps when the defender mashes, staggers when they delay, and a throw when they just block. Rarely presses again into a minus situation. |
-| Adaptability: Inelastic ↔ Elastic | **5** | The defining trait. Anything that got counter-hit or punished in game 1 shows up less in game 2. They also re-test it later instead of dropping it forever. (Confirmed since the 27 Nov redefinition, obs-0036, which asks whether the opponent's best first-half weapon kept working: winners 3.3 vs 2.8, higher in 63% of 500 sets at the 3 Dec count (64% of 418 at the 2 Dec evening count, 64% of 391 earlier on 2 Dec, 64% of 289 on 29 Nov, 66% of 247 on 28 Nov). The old count of reused punished moves read 3.0 vs 3.2.) |
-| Risk tolerance: Low ↔ High | **2-3** | Wake-up reversals mainly when the reversal kills or swings the round, Drive Impact as a punish or a read rather than a habit, and few raw jumps. Takes the throw midscreen. Willing to gamble when they're losing and the gamble wins the round. (Data so far: winners score a little higher, 3.2 vs 3.0, higher in 58% of sets; their extra risk is mostly Drive spent on hits, see Resource use.) |
-| Initiative: Reactive ↔ Proactive | **3** | Walks forward and claims space, but doesn't run into pokes. Lets the opponent make the first mistake at the edge of their range, then punishes it. (Data so far: 3.0 vs 3.2 over 400 sets, winner higher in only 46%; it was 3.0 vs 3.0 at 122 sets. Who starts exchanges doesn't decide sets; what each press earns does.) |
-| Composure: Steady ↔ Tilts | **1** | Plays the same after a 3,000 combo or a lost round. Losing round 1 doesn't change their risk-taking; the information from it does. |
-| Variety: Scripted ↔ Mixed | **3-4** | Has a default for each common situation (a "checkpoint"), and mixes it when the opponent shows they've learned it. Mixed enough to stay unpredictable, but not random. |
-| Resource use: Conservative ↔ Spendthrift | **4** | Spends Drive where it pays (a hit-confirmed Drive Rush cancel, a corner carry, a burnout that ends the round) and keeps enough back to defend. Rarely ends a round with a full super gauge. (Revised from 3: set winners average 4.0 to the loser's 2.6 and score higher in 84% of sets, still the widest gap of any spectrum. They spend more, but on hits: 1.8 combo Drive Rush cancels a game to 1.0, and more cheap raw Drive Rushes (3.7 vs 3.0), while pressure cancels on block are even, 1.0 vs 1.0. Cash-in, the share of Drive and super spent in combos that landed, says the same: 4.1 vs 2.8, 77%.) |
+| Temperament (defense): Impulsive ↔ Mindful | **3-4** | Blocks first after blockstrings and on wake-up, and acts on a delay (about a 6-frame throw tech, or ~12f against staggers) instead of pressing on reversal timing. Still challenges with a fast button often enough that frame traps are a real risk for the attacker. (Data: no difference, 2.94 vs 2.97, 48%. What separates on wake-up is the result, not how often they block.) |
+| Temperament (offense): Impulsive ↔ Mindful | **3-4** | Uses plus frames on purpose: frame traps when the defender mashes, staggers when they delay, a throw when they just block. Rarely presses again into a minus situation. (Data: 3.15 vs 3.03, 53%.) |
+| Adaptability: Inelastic ↔ Elastic *(set only)* | **5 in the sets they win** | Anything that got counter-hit or punished in game 1 shows up less in game 2, and gets re-tested later rather than dropped forever. (Data: winners 3.39 vs 2.92, 63%. It describes the set: only 6% of its spread is between players.) |
+| Risk tolerance: Low ↔ High | **3** | Wake-up reversals mainly when they kill or swing the round, and Drive Impact as a punish or a read rather than a habit. Takes the throw midscreen, and gambles when losing and the gamble wins the round. (Data: 3.22 vs 2.96, 59%. The extra risk is mostly Drive spent on hits; see Resource use.) |
+| Initiative: Reactive ↔ Proactive | **3** | Walks forward and claims space, but doesn't run into pokes. Lets the opponent make the first mistake at the edge of their range, then punishes it. (Data: 2.93 vs 3.05, winner higher in only 48%. Who starts exchanges doesn't decide sets; what each press earns does.) |
+| Composure: Steady ↔ Tilts *(set only)* | **1** | Plays the same after a 3,000 combo or a lost round. (Data reads the wrong way: winners 3.13 vs 2.87, likely because they have more to do after landing a big combo. A measure to fix.) |
+| Variety: Scripted ↔ Mixed *(set only)* | **3-4** | Has a default for each common situation (a "checkpoint") and mixes it when the opponent shows they've learned it. (Redefined 3 Dec as spread within a kind of choice: which button after blocking, which non-risky wake-up option. Data: 3.10 vs 2.96, 54%. Only 7% of its spread is between players, so it's read per set.) |
+| Resource use: Conservative ↔ Spendthrift | **4** | Spends Drive where it pays (a hit-confirmed Drive Rush cancel, a corner carry, a burnout that ends the round) and keeps enough back to defend. Rarely ends a round with a full super gauge. (Data: 3.81 vs 2.60, 81%, the widest gap of any spectrum.) |
+| Cash-in: Speculative ↔ Cashes in | **4** | The Drive and super they spend goes into combos that landed, not into rushes and cancels that get blocked. (Data: 3.75 vs 2.62, 77%.) |
+| Space: Gives ground ↔ Takes ground | **4** | Spends more of the round cornering than cornered. (Data: 4.07 vs 2.52, 77%. Winners corner the opponent for 22% of live time against 13%.) |
+| Neutral: Grounded ↔ Airborne | **3** | Jumps about as much as their character usually does. (New 3 Dec. Data: no difference, 3.06 vs 3.02, 52%. How often a player jumps doesn't decide sets; whether the jumps get anti-aired does, see Upsets.) |
+| Offense mix: Strikes ↔ Throws | **3-4** | A throw is part of the default offense once the opponent respects strikes. (New 3 Dec. Data: 3.43 vs 3.24, 55%, over 283 sets with enough openings. Raw throws separate more: 2.06 vs 1.52 a game, 65%.) |
+| Defense method: Blocks ↔ Parries | **3** | Blocks by default. Parries and Drive Reversals are tools, not the defense. (New 3 Dec. Data: 2.84 vs 2.97, winner higher in only 47%: losers lean a little more on parry and Drive Reversal; see Drive Reversals below.) |
+| Button economy: Patient ↔ Busy | **3** | Presses about as much as anyone. What matters is what each press earns. (New 3 Dec, Theory #4. Data: 3.12 vs 2.97, 58%. Decision presses per round are almost even, 12.7 vs 12.4, while damage per press is 726 vs 508.) |
 
 ### What their games look like
-- **Damage taken** comes mostly from honest 50/50s and lost neutral exchanges, not from pressing in pressure, jumping into anti-airs or blocked reversals.
+Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets where the winner was higher.
+- **Damage taken** comes mostly from honest 50/50s and lost neutral exchanges, not from pressing in pressure, jumping into anti-airs or blocked reversals. The loser takes more mid-range counter-hit damage in 68% of sets (obs-0056).
 - **Damage dealt** comes from whiff punishes, punish counters on unsafe moves, and conversions from checkpoints (Drive Rush jab, plus-on-block strings, knockdowns).
-- **Anti-airs:** close to every jump in their reach. Opponents learn to stop jumping by game 2. (Across sets this separates winners less than expected, 1.2 vs 0.9 a game, higher in 61% of sets, because it depends on how much the matchup jumps. In a matchup built on jumps it can decide the set: Cheez's Juri landed 33 Tensenrin anti-airs to the opponents' 9 over ten sets.)
-- **Drive:** they spend it on hits and keep it out of gapped blockstrings. Burnouts lean only slightly to the loser (0.58 vs 0.66 a game once a burnout spent on a combo that kills isn't counted, recounted 2026-11-30 after fixing uncounted end-of-game burnouts, obs-0047); what the Drive bought matters more. They use Drive Reversal less: 0.17 a game to the loser's 0.24, though most sets have none.
-- **Punishes:** max or near-max punishes on blocked DPs and heavy specials, and few missed punishes. Winners land about twice the punish counters (0.95 vs 0.45 a game, higher in 75% of sets) and more counter hits (5.8 vs 4.4, 73%).
-- **Lethals:** they finish the round when they can. Lethal chances (a combo where a route their character has landed would kill) convert 87% of the time from 1800 MR up, against 79-80% below; the drops are mostly unconfirmed counter hits, and nearly half needed no meter (obs-0048).
-- **Throws:** a throw in the default offense. Winners throw 2.1 times a game to the loser's 1.4 (higher in 67% of sets). When a throw-led player stops throwing, their offense shrinks to whatever the opponent is ready for (AZ_Young02 vs PepsiHeart: 15 throws in games 1-4 went 3-1, none in games 5-7 went 0-3, 5 in games 8-9 went 2-0). Within a character it can be the gap between levels: Broski's A.K.I. (about 2,000 MR) threw 1.6 times a round and looped the throw after knockdowns 80 times in 20 sets; Zastorial's (about 1,530 MR) threw 0.7 times and looped it 13 times in 15 (obs-0026).
-- **Defense:** they don't hold block much more often than losers (22% vs 20% after a blocked string, 22% vs 19% on wake-up), but they take less of their damage on wake-up (12% of damage taken vs 14%). The difference is the wake-up option they pick, not how often they block.
+  - Punish counters: 0.83 vs 0.45 a game, 69%.
+  - Counter hits: 5.53 vs 4.23, 74%.
+  - Whiff punishes: 54% of chances converted against 39%, 65%.
+  - Close block punishes: 56% against 48%.
+- **Anti-airs:** close to every jump in their reach, and opponents learn to stop jumping by game 2.
+  - Across sets it separates less than expected: 1.18 vs 0.95 a game (60%); 41% vs 36% of free jump-ins (54%). It depends on how much the matchup jumps.
+  - In a matchup built on jumps it can decide the set: Cheez's Juri landed 33 Tensenrin anti-airs to the opponents' 9 over ten sets.
+  - In upsets, the favourite's anti-air collapses from 44% to 29% (obs-0055).
+- **Drive:** spent on hits and kept out of gapped blockstrings.
+  - Combo Drive Rush cancels: 1.66 vs 0.92 a game, 73%.
+  - Raw Drive Rush: 3.83 vs 3.16, 60%.
+  - Pressure cancels on block: even, 0.98 vs 0.97.
+  - Burnouts lean only slightly to the loser: 0.58 vs 0.65 a game, not counting a burnout spent on a combo that kills (obs-0047).
+  - Drive Reversals: 0.21 vs 0.26 a game, though most sets have none.
+- **Lethals:** they finish the round when they can. Lethal chances (a combo where a route their character has landed would kill) convert 87% of the time from 1800 MR up, against 79-80% below. The drops are mostly unconfirmed counter hits, and nearly half needed no meter (obs-0048). Within a set, conversion barely separates winner and loser: 89% vs 87%.
+- **Throws:** part of the default offense. Winners throw 2.06 times a game to the loser's 1.52 (65%). Throws matter most below 1400 MR and from 1700 up, not at 1400-1699 (obs-0056).
+  - When a throw-led player stops throwing, their offense shrinks to whatever the opponent is ready for. AZ_Young02 vs PepsiHeart: 15 throws in games 1-4 went 3-1, none in games 5-7 went 0-3, and 5 in games 8-9 went 2-0.
+  - Within a character it can be the gap between levels. Broski's A.K.I. (about 2,000 MR) threw 1.6 times a round and looped the throw after knockdowns 80 times in 20 sets. Zastorial's (about 1,530 MR) threw 0.7 times and looped it 13 times in 15 (obs-0026).
+- **Defense:** they hold block only a little more than losers: 22% vs 21% after a blocked string, 22% vs 19% on wake-up. But they take less of their damage on wake-up (11% of damage taken vs 12%). The difference is the wake-up option they pick, not how often they block.
 - **Matchup rules:** some characters change what defense costs. Arjun's blocked pressure leaves white (recoverable) health that his next hit cashes in: 24-36% of his damage came that way in every reviewed Arjun set. Damage in the data counts that white health (since 23 Nov 2026).
-- **Space:** they spend more of the round cornering than cornered. The set winner takes more ground in 76% of sets (4.3 vs 2.6, obs-0035), and 15 of the 16 notable players with enough sets corner more than they're cornered (obs-0041); the exception is 3Dolla's command-grab Alex, cornered more even in wins (obs-0053).
+- **Space:** the set winner takes more ground in 77% of sets. 15 of the 16 notable players with enough sets corner more than they're cornered (obs-0041); the exception is 3Dolla's command-grab Alex, cornered more even in wins (obs-0053). In upsets the corner matters less: the underdog out-corners the favourite in only 55% (obs-0055).
 - **Adaptation:** when they lose a game, the next game shows a specific change (e.g. "stopped teching, started back-jumping in the corner"), tagged *New* or *Improved*.
 - **Comebacks:** they come back from 0-1 often, because they treat the first game as information.
 
 ### What the data says so far
-From 709 complete reviewed sets (winner vs loser of the same set, unweighted, as of 3 Dec 2026; 588 on 2 Dec, 400 on 29 Nov, 341 on 28 Nov, 215 on 26 Nov, and earlier versions were MR-weighted at 122 sets. Most sets include .shog, so treat small gaps as hints):
-- **Archetype:** Fundamentalist wins 73% of its player-sets (200 of 274), Aggressive 51% (205 of 399), Balanced 49% (231 of 469), Defensive 26% (69 of 270) (3 Dec count, 709 complete sets). Most reads are now the recalibrated generated ones (obs-0038); at 215 sets Balanced led with 61% and Fundamentalist had only 13 player-sets. The profile above stays Balanced as a target, but the data says a patient, counter-poking lean wins more.
-- **Clearest differences:** damage per decision press (732 vs 499, winner higher in 85% of sets), Resource use (4.1 vs 2.8, 84% at the 3 Dec count), Cash-in (77%), Space (76%), counter hits (75%), combo Drive Rush cancels (74%), punish counters (70%), throws (66%), Adaptability (64%), anti-airs (60%), raw Drive Rush (60%), less damage taken on wake-up, and fewer Drive Reversals.
-- **No difference:** pressure Drive Rush cancels, throw techs, holding block after a string or on wake-up, Temperament (defense), and decision presses per round (12.9 vs 12.7). Perfect parries lean slightly to winners (54%), though notable players parry clearly more than their opponents (0.29 vs 0.18 a round, obs-0041). Initiative and Variety lean slightly to the loser.
-- **Decision presses** (where players press, with what, and what happens; `tools/full_review_decision_presses.py`): about a third of decision presses land and about one in six gets the presser hit, for every player measured so far. Players differ in where they press, not in how well. Among three Cammy players (.shog ~1700, Coosco ~1880, RobTV ~1940): 2MP as a mid-range check got .shog hit 28% of the time; pressing on the first free frame after blocking was 17% for .shog vs 8% for RobTV; oki throws landed 90% for RobTV and Coosco, who throw on 11-19% of oki presses to .shog's 6%.
-- **Economy of buttons:** every player measured takes 45-50% of a set's decision presses, so the share alone doesn't predict much. What separates them is damage per decision press against the opponent's (.shog 650 vs 494; Cheez 695 vs 490; jueks 601 vs 392; across all 480 sets, 732 vs 499 for the winner) and who wins the Drive war (Heretic: 0 burnouts, opponents 0.21 a round).
-- **Predictions:** blind pre-set predictions picked the winner in 68% of 557 sets (Low confidence 58%, Medium 73%, High 85 of 98; 3 Dec count, obs-0044 recounted the split). Picking the higher-MR player was right in 67% of the 546 sets where both MRs are known. Many recent sets are strangers on Buckler with only MR to go on, and Low-confidence calls are close to a coin flip, so the predictions still help most with the deciding factors (obs-0042, obs-0044).
+From 711 complete reviewed sets (winner vs loser of the same set, unweighted, as of 3 Dec 2026, after the spectra v2 recalibration). Earlier counts: 709 earlier on 3 Dec, 588 on 2 Dec, 400 on 29 Nov, 341 on 28 Nov, 215 on 26 Nov, and earlier versions were MR-weighted at 122 sets. 559 of the 711 sets don't include .shog, and the figures without them move by a point or two at most.
+- **Set styles:** Fundamentalist wins 73% of its player-sets (201 of 275), Aggressive 52% (206 of 400), Balanced 49% (231 of 470), Defensive 25% (69 of 271). Most reads are the recalibrated generated ones (obs-0038); hand-written reads that say Footsies Enjoyer count as Fundamentalist. "Defensive" mostly labels a player who got run over in that set.
+- **Player archetypes** (42 pools of 5+ sets on one character):
+  - Footsies Enjoyer won 82% (72 of 88, 5 pools).
+  - Counter-puncher 74% (23 of 31).
+  - Grappler 67%.
+  - Zoner, Space controller, Rushdown and Maniac 61-62%.
+  - Observer 58%, Balanced 57%.
+  - Small pools, and players with that many sets are mostly the stronger ones.
+- **Clearest differences:**
+
+  | Measure | Winner higher in |
+  |---|---|
+  | Damage per decision press (726 vs 508) | 84% |
+  | Resource use | 81% |
+  | Cash-in, Space | 77% |
+  | Cornering share of live time | 75% |
+  | Counter hits | 74% |
+  | Combo Drive Rush cancels | 73% |
+  | Punish counters | 69% |
+  | Throws, whiff punish rate | 65% |
+  | Adaptability | 63% |
+  | Anti-airs, raw Drive Rush | 60% |
+
+  Winners also take less damage on wake-up and use fewer Drive Reversals.
+- **No difference:**
+  - Pressure Drive Rush cancels.
+  - Throw techs.
+  - Holding block after a string or on wake-up.
+  - Temperament (defense).
+  - Neutral (jumps against the character), Variety and Initiative.
+  - Lethal conversion within a set.
+  - Decision presses per round (12.7 vs 12.4).
+
+  Perfect parries lean slightly to winners (53%), though notable players parry clearly more than their opponents (0.29 vs 0.18 a round, obs-0041). Defense method (blocks vs parries) and Initiative lean slightly to the loser.
+- **Set winner by MR band** (without .shog's sets, 556 sets): these predict the winner in every band (obs-0056):
+  - Damage per press: 84%, 735 vs 510.
+  - Cornering: 74%, 22% vs 13% of live time.
+  - Counter hits: 72%, 2.19 vs 1.65 a round.
+  - Combo Drive Rush cancels: 71%, 0.60 vs 0.34.
+  - Less mid-range counter-hit damage taken: the loser took more in 68%, 2,284 vs 1,640.
+
+  Throws matter below 1400 and from 1700 up but not at 1400-1699. Anti-air (55%), lethal conversion (47%), burnouts, pressure Drive Rush cancels and defensive choices barely separate winners from losers.
+- **Upsets** (the lower-MR player wins; without .shog's sets: 58 of 258 sets with a 50+ MR gap, 28 of 155 at 100+; obs-0055):
+  - **The underdog** does more damage per press (607 vs 474 in its losses), punishes more (close 59% vs 48%, whiff 42% vs 33%) and lands more counter hits (2.10 vs 1.55 a round).
+  - **The favourite's** anti-air drops from 44% to 29%, and its punishing collapses: close punishes 59% to 43%, and 63% to 29% at a 100 MR gap.
+  - **Jumps are the neutral skip that matters.** Underdog jump-ins get anti-aired 19% of the time against 32%, and do 662 vs 382 damage a round.
+  - **Same-set comparison:** in the upset sets, the underdog beat the favourite on damage per press and whiff punishes in 74%, and on anti-air in 61%, but on cornering in only 55%.
+  - Skip specials and Drive Impact add a little; pressure Drive Rush cancels add nothing. Lethal conversion, burnouts and defensive choices don't change.
+- **Decision presses** (where players press, with what, and what happens; `tools/full_review_decision_presses.py`): about a third of decision presses land, and about one in six gets the presser hit, for every player measured so far. Players differ in where they press, not in how well. Among three Cammy players (.shog ~1700, Coosco ~1880, RobTV ~1940):
+  - 2MP as a mid-range check got .shog hit 28% of the time.
+  - Pressing on the first free frame after blocking: 17% for .shog against 8% for RobTV.
+  - Oki throws landed 90% for RobTV and Coosco, who throw on 11-19% of oki presses to .shog's 6%.
+- **Economy of buttons:** every player measured takes 45-50% of a set's decision presses, so the share alone doesn't predict much. What separates them:
+  - Damage per decision press against the opponent's: .shog 650 vs 494; Cheez 695 vs 490; jueks 601 vs 392; across all 711 sets, 726 vs 508 for the winner. The Button economy spectrum says the same: busy or patient barely matters (58%).
+  - Who wins the Drive war: Heretic had 0 burnouts, the opponents 0.21 a round.
+- **Predictions:** blind pre-set predictions picked the winner in 69% of 539 graded blind sets: Low confidence 59% (164 of 279), Medium 74% (125 of 169), High 93% (83 of 89). Picking the higher-MR player was right in 67% of the 546 sets where both MRs are known. Many recent sets are strangers on Buckler with only MR to go on, and Low-confidence calls are not much better than a coin flip. So the predictions help most with the deciding factors (obs-0042, obs-0044).
 - **Fireball Drive Rush:** across the fireball characters, a fireball into Drive Rush netted +156 damage per use for 1.3 Drive bars, against +224 for a raw Drive Rush at about 1 bar. Rounds where a player's fireball rushes netted positive were won 60.5% of the time (obs-0027). What decides it is the button after the first blocked one: a low or a throw, not a second mid strike.
-- **Measures to fix:** Composure reads the wrong way (winners score as tilting more, 3.4 vs 3.0, likely because they have more to do after a big combo).
-- **Notable players** (49 flagged, median MR about 2040 vs 1920 for their opponents in paired sets): all sixteen with five or more sets against non-notable opponents land more counter hits; fifteen of sixteen do more damage per press, corner more than they're cornered (3Dolla is the exception) and spend more super; eleven of sixteen throw more, parry more and use more combo Drive Rush cancels; ten of sixteen anti-air more (obs-0041, obs-0043, obs-0044, obs-0054; recounted 2026-12-03 with LeviHakai., 3Dolla and RiddlesMK). LeviHakai., 3Dolla and RiddlesMK lose sets the way 2BASSA and Shuto do: more mid-range counter hits taken (about 5,200-5,500 a game in losses against 4,000-4,700 in wins) and more throws from the opponent (obs-0053). Shuto (Ryu / Akuma, about 2,240 MR) has the narrowest counter-hit edge (1.65 vs 1.62 a round) and anti-airs and parries less than the opponents, winning on damage per press and the corner; Shuto's lost sets took 5,921 mid-range counter-hit damage a game to 3,841 in wins, the same split as 2BASSA's (obs-0052). Betty (11-11) kept the habits but not the damage per press, which is the measure that tracks winning. Kilzyou's five sets against Broski went to whoever's throw game showed up: 8-9 throws won, 1-3 lost (obs-0043). 2BASSA (24-16 over 41 sets) won when taking fewer mid-range counter hits (3,880 a game against 6,156 in losses) and anti-airing twice as often; the throw count barely moved, the opponent's did (obs-0045). Paladin (Ryu, 22-16 over 40 sets) is one of the two who don't out-throw their opponents; Paladin's lost sets are the ones where the opponent pressed, threw and jumped more, with Paladin opened up on block almost twice as much (obs-0046).
-- **Set winner by MR band** (without .shog's sets, 556 sets; share = % of sets where the winner is higher, raw = winner / loser): damage per press (84%, 735 vs 510), cornering (74%, 22% vs 13% of live time), counter hits (72%, 2.19 vs 1.65 a round), combo Drive Rush cancels (71%, 0.60 vs 0.34) and less mid-range counter-hit damage taken (the loser took more in 68%, 2,284 vs 1,640) predict the winner in every band. Throws matter below 1400 and from 1700 up but not at 1400-1699; anti-air (55%), lethal conversion (47%), burnouts, pressure Drive Rush cancels and defensive choices barely separate winners from losers (obs-0056).
-- **Upsets** (lower-MR player wins; without .shog's sets: 58 of 258 sets with a 50+ MR gap, 28 of 155 at 100+): the underdog does more damage per press (607 vs 474 in its losses), punishes more (close 59% vs 48%, whiff 42% vs 33%) and lands more counter hits (2.10 vs 1.55 a round); the favourite's anti-air drops (44% to 29%) and its punishing collapses (close 59% to 43%; 63% to 29% at a 100 MR gap). Jumps are the neutral skip that matters (underdog jump-ins anti-aired 19% vs 32%, 662 vs 382 damage a round; in the same upset sets the underdog out-did the favourite on damage per press and whiff punishes in 74%, on anti-air in 61%, but on cornering in only 55%); skip specials and Drive Impact add a little, pressure Drive Rush cancels nothing. Lethal conversion, burnouts and defensive choices don't change (obs-0055).
-- **Round openers:** in ranked, .shog's opponents land the first hit in 61% of rounds (49% across all his sets), but the first hit alone isn't decisive; the counter-hit openers on a mid-range button are the expensive ones.
-The live numbers are on SHOTOKAN Web's What winning players do page; this section is updated as the data grows.
+- **Measure to fix:** Composure reads the wrong way: winners score as tilting more, 3.13 vs 2.87.
+- **Notable players** (49 flagged, median MR about 2040 vs 1920 for their opponents in paired sets; obs-0041, obs-0043, obs-0044, obs-0054, recounted 2026-12-03 with LeviHakai., 3Dolla and RiddlesMK). Of the sixteen with five or more sets against non-notable opponents:
+  - All sixteen land more counter hits.
+  - Fifteen do more damage per press, corner more than they're cornered (3Dolla is the exception) and spend more super.
+  - Eleven throw more, parry more and use more combo Drive Rush cancels.
+  - Ten anti-air more.
+- **How notable players lose sets:**
+  - LeviHakai., 3Dolla and RiddlesMK lose the way 2BASSA and Shuto do: more mid-range counter hits taken (about 5,200-5,500 a game in losses against 4,000-4,700 in wins) and more throws from the opponent (obs-0053).
+  - Shuto (Ryu / Akuma, about 2,240 MR) has the narrowest counter-hit edge (1.65 vs 1.62 a round), and anti-airs and parries less than the opponents. Shuto wins on damage per press and the corner. Shuto's lost sets took 5,921 mid-range counter-hit damage a game to 3,841 in wins, the same split as 2BASSA's (obs-0052).
+  - Betty (11-11) kept the habits but not the damage per press, which is the measure that tracks winning.
+  - Kilzyou's five sets against Broski went to whoever's throw game showed up: 8-9 throws won, 1-3 lost (obs-0043).
+  - 2BASSA (24-16 over 41 sets) won when taking fewer mid-range counter hits (3,880 a game against 6,156 in losses) and anti-airing twice as often. 2BASSA's throw count barely moved; the opponent's did (obs-0045).
+  - Paladin (Ryu, 22-16 over 40 sets) is one of the two who don't out-throw their opponents. Paladin's lost sets are the ones where the opponent pressed, threw and jumped more, and Paladin was opened up on block almost twice as much (obs-0046).
+- **Round openers:** in ranked, .shog's opponents land the first hit in 61% of rounds (49% across all of .shog's sets). The first hit alone isn't decisive; the expensive openers are counter hits on a mid-range button.
+
+The live numbers are on SHOTOKAN Web's What winning players do page; this section is updated as the data grows (`work/meta-2026-12-03/recount.py`).
 
 ### Their weaknesses (none are huge)
 - Can be slow to start, giving away the first round while they collect information.
 - A very fast-paced opponent with a strong, unusual gimmick can steal a game before the adjustment comes.
 - Mindful defense can be farmed by an opponent who throws more than average, until they adjust (and they do).
+- When they're the favourite, their own anti-air and punishing are what slip in an upset, not their offense (obs-0055).
 
 ### How to beat them
-Don't try to out-guess them; they want to play the guessing game. Change what you do before they adjust. Take the round leads early, keep your own Drive high, and play the matchup's fundamentals well enough that their extra information doesn't matter.
+Don't try to out-guess them; they want to play the guessing game. Change what you do before they adjust. Take the round leads early, keep your own Drive high, and play the matchup's fundamentals well enough that their extra information doesn't matter. The upsets in the data show the route: make each press count, punish every whiff and blocked mistake, and jump when they stop anti-airing.
 
 ---
 
 ## Part 2: How Street Fighter plays
 
-Street Fighter is a game of **space, time and information**. Two players stand on a line, and each character's normal moves cover a part of it. Each move has startup (frames before it can hit), active frames (when it can hit) and recovery (frames before you can act again). Most of a match happens at the range just outside where those moves hit. This is the "footsies" range: each player walks forward and back, sticks out pokes, and waits for the other to commit. Walking forward beats a player who is waiting to whiff punish. A poke beats a player who walks forward. A whiff punish beats a player who sticks out a poke. Nobody wins this triangle every time, so neutral is mostly about reading what the opponent is about to do, and spacing yourself so their likely action fails.
+### A game of turns, space and information
+Street Fighter 6 is two players on a line, taking turns. Each move has startup (frames before it can hit), active frames and recovery (frames before you can act again), and the frame advantage after a hit or block decides whose turn it is next. A player who is plus acts first. A player who is minus should usually wait.
 
-When one player lands a hit or a knockdown, the game shifts from neutral to **offense and defense**. The attacker is usually "plus" on the frame meter, so they get to act first. They mix up four things: hitting (low, overhead, or a frame trap that catches a button), throwing (which beats blocking), waiting (a shimmy that baits a throw tech or a button) and moving. The defender has their own set: block, tech the throw, jump out, press a fast button, use an invincible reversal, or spend meter on a Drive Reversal or Drive Parry. Every defensive option loses to something. The skill is choosing the option whose worst case you can afford, given both players' health, Drive, super, screen position and the score. Taking a throw midscreen is often the right answer. Teching a throw that turns out to be a shimmy can cost a third of your life.
+Almost every exchange comes down to three questions:
+- Whose turn is it?
+- How far apart are the players?
+- What does each player know about the other's habits?
 
-Street Fighter 6 adds a shared resource on top of this: the **Drive gauge**. Six bars fund Drive Rush (a burst forward, from neutral or as a cancel off a hit or block), Drive Parry, Drive Impact (an armored attack that crumples you if you're cornered or burnt out), Drive Reversal (a guard-cancel escape) and OD (enhanced) specials. Blocking and getting hit also drain it. Running out ("burnout") is a big deal: you lose all Drive tools, take chip damage, and a blocked Drive Impact in the corner stuns you. So every round has an economy. Spending three bars on a Drive Rush cancel can turn a light hit into a corner carry. Spending them on a gapped blockstring or an unconfirmed cancel can lose you the round two exchanges later. The super gauge (three bars, Level 1-3 and the Critical Art) works the same way: a super ends a round, punishes a move that would otherwise be safe, or goes through a fireball.
+The rest of the game is learning to answer those three quickly and to make the opponent answer them wrong.
 
-The general strategy follows from all this. **Win neutral by being harder to read than your opponent:** know the ranges of your best pokes and anti-airs, walk instead of jumping, and punish what they commit to. **Turn every hit into the most you can afford:** confirm before you spend, and end combos in the knockdown or corner that gives you the next mixup. **On offense, start with the safest option that covers the most** (usually a throw or a safe string), learn how they answer it, and only then call that answer out. **On defense, default to blocking**, pick your reversals by risk and reward instead of fear, and keep enough Drive to escape. **Manage resources** so you burn out the other player, not yourself.
+### Neutral: the fight for the first hit
+Neutral is the space between turns, usually at the range just outside where the best pokes hit. Each player walks forward and back, sticks out buttons, and waits for the other to commit.
+- **The basic triangle:**
+  - Walking forward beats a player waiting to whiff punish.
+  - A poke beats a player walking forward.
+  - A whiff punish beats a player who pokes at the wrong range.
+- **Jumping** is the gamble on top of the triangle. It beats a poke, but an anti-air beats it outright.
+- **Raw Drive Rush** is the cheap way to skip the triangle: one bar, and a clean or counter hit if it gets checked.
 
-Above it all is **adaptation**. Characters and frame data give everyone the same options; the player decides how often to use each one. Good players gather information early (does this player mash on wake-up? tech every throw? jump when they get nervous?), then shape their offense and defense around it, while keeping the opponent from doing the same to them. That's why sets are first to two or three games, and why consistency (removing gambles, playing your character's win condition, staying calm after a bad round) beats flashy play over the long run. The player who learns faster across a set, and who makes their losses cheap, is the one who keeps winning.
+The data says this is where sets are decided. The loser takes more counter-hit damage at mid range in two sets out of three. The winner lands more counter hits (74% of sets) and more whiff punishes (65%). A counter hit on a pressed button is the most common way a round turns: it doesn't just do damage, it hands the other player the next turn too.
+
+Neutral rewards patience and spacing more than speed. Press at the range where your button wins and theirs doesn't, and stop just outside the range where theirs wins. Don't push the same button at the same distance twice in a row. When the opponent starts jumping, the anti-air has to come out every time. In upsets, the favourite's anti-air collapsing (44% to 29% of free jump-ins) is one of the clearest signs of who loses.
+
+### The turn: offense and defense
+After a hit, a knockdown, or a blocked move that leaves the attacker plus, the game becomes offense against defense.
+
+**The attacker** has four things to choose from:
+- **Strike:** a low, an overhead, or a frame trap that catches a button.
+- **Throw:** beats blocking.
+- **Wait (a shimmy):** step back to bait a throw tech or a button, then punish it.
+- **Move:** reposition, or keep the turn going with a Drive Rush.
+
+**The defender** has their own set:
+- block;
+- tech the throw;
+- jump out;
+- press a fast button;
+- use an invincible reversal;
+- spend Drive on a Drive Parry or a Drive Reversal.
+
+Every option on both sides loses to something. Neither player can react to the other in time up close, so offense and okizeme are reads, like a hand of poker: each side picks the option that beats what the other has been doing.
+
+**Defense is about the cost of being wrong.** Blocking loses only to throws and mixups. Teching a throw that turns out to be a shimmy can cost a third of your life. Pressing on a reversal frame against a frame trap can cost half of it. So the right defensive choice is the one whose worst case you can afford, given health, Drive, super, screen position and the score.
+- Taking a throw midscreen is often correct.
+- Holding block isn't what separates winners (they hold about as often as losers); choosing the right moment not to hold block is.
+
+**Offense is about structure.**
+- Start with the option that covers the most and risks the least, usually a throw or a safe string.
+- Watch how the opponent answers it.
+- Only then call that answer out: shimmy the teching player, frame-trap the masher, throw the blocker.
+
+Throws stay part of a winner's offense at every level (winners throw more in about two sets in three), because a player who never throws lets the defender block forever.
+
+### Punishing and conversion: making each turn count
+Both players get roughly the same number of chances. Every player measured takes 45-50% of a set's decision presses. What separates winners is what each press earns: 726 damage per decision press for the winner against 508 for the loser, and the winner is higher in 84% of sets. That's the strongest single measure of who wins, in every MR band.
+
+The damage comes from:
+- **Punishing everything that's unsafe.** A blocked DP, a heavy special, or a whiffed button gets the best punish the character has, not just a jab. Winners land almost twice the punish counters.
+- **Confirming before spending.** A hit-confirmed Drive Rush cancel turns a light hit into a full combo and a corner carry. An unconfirmed one turns a blocked button into a lost turn and three bars gone. Winners use nearly twice the combo Drive Rush cancels; pressure cancels on block don't separate winners from losers at all.
+- **Ending combos where the next turn is best:** a knockdown with good okizeme, or the corner. The winner corners the loser for 22% of live time against 13%, and that time is worth more than the damage, because a cornered player's every option gets worse.
+- **Closing rounds.** When a combo would kill, it has to kill. Lethal chances are converted about 87% of the time from 1800 MR up, and most of the drops are unconfirmed counter hits.
+
+### Resources: the Drive economy
+SF6 puts a shared budget on top of the turns.
+- **The Drive gauge** has six bars, regenerating. It funds Drive Rush, Drive Parry, Drive Impact, Drive Reversal and OD specials, and blocking and getting hit drain it.
+- **Running out (burnout)** takes away every Drive tool, adds chip damage, and lets a blocked Drive Impact in the corner stun.
+- **The super gauge** (three bars) ends rounds, punishes moves that would otherwise be safe, and goes through fireballs.
+
+The economy isn't won by saving. Set winners spend more: Resource use is the widest gap of any spectrum (winner higher in 81% of sets). But they spend it on hits (Cash-in, 77%): combo cancels, corner carries, supers that finish the round. The player who loses the economy is the one whose Drive goes into blocked pressure, unconfirmed cancels and parries that bought nothing. Burnouts only lean slightly to the loser. What the Drive bought matters more than how much was left.
+
+### Reads, reactions and conditioning
+Reactions are slower than the game. Seeing something takes about 12-15 frames, and most up-close options are faster. So:
+- Okizeme and pressure are reads.
+- Neutral is a mix of reads and spacing.
+- Real reactions happen mostly when a player is uncommitted (walking, blocking, shimmying back) and watching for one specific thing: a jump, a Drive Rush, a Drive Impact, a whiffed throw tech.
+
+A player juggling several threats reacts slower than one who has narrowed down what to look for. That is why stacking options works on offense.
+
+Because so much is a read, every repeated action teaches the opponent something. A player who reverses on wake-up twice teaches the opponent to block and bait. A player who techs every throw teaches them to shimmy.
+- **Good players condition on purpose.** They show one option early so a different one works later, and they cash the conditioned response in when it pays the most: when the hit kills, or takes the opponent's last Drive bar.
+- **Weaker players condition by accident**, and the opponent cashes it in for them.
+- **Some spots exist mainly because one player understands them better than the other.** A move that's technically minus, but spaced so the defender isn't sure what reaches, wins exchanges it shouldn't on paper. The defender hesitates instead of taking the turn.
+
+### Across a set: adaptation
+Characters and frame data give everyone the same options. The player decides how often to use each one, and changes it as the set goes.
+- Sets are first to two or three games because the first game is information: what does this player do on wake-up, after a blocked string, when they're cornered, when they're losing?
+- Winners show a specific change after a lost game.
+- In the data, the opponent's best weapon in the first half of a set works less in the second half for the winner (Adaptability, winner higher in 63% of sets).
+- That's a property of the set, not a fixed trait. The same player adapts in one set and doesn't in the next.
+
+### What wins, in order
+1. **Make each press count.** Press at ranges where your button wins, confirm before spending, and convert every hit into damage, corner and a good next turn.
+2. **Punish everything.** Blocked unsafe moves, whiffs, and jumps that should be anti-aired. In upsets, it's the favourite who stops doing this.
+3. **Don't get counter-hit at mid range.** It's the most expensive habit in the data, and the clearest difference between a notable player's won and lost sets.
+4. **Own the corner.** Take ground with hits and throws, and get out of the corner before it costs a round.
+5. **Spend Drive on hits.** Keep enough back to defend and escape, and burn the opponent out, not yourself.
+6. **Defend by cost.** Block by default, take the cheap losses, and pick reversals and techs by what the opponent has shown, not by fear.
+7. **Learn the opponent faster than they learn you.** Gather information early, change before they adjust, and harvest what you've taught them when it ends the round.
+
+How much a player presses, jumps, parries or blocks barely separates winners from losers once their character is accounted for. What does separate them is what those choices earn. Consistency beats flash over a set: remove the gambles that don't pay, play your character's win condition, and make your losses cheap. The player who does that while learning faster across the set is the one who keeps winning.

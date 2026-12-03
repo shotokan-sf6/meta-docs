@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-03 (meta description regenerated)
+- sf6-meta-description.md Part 1 regenerated from the 711-set recount after spectra v2 (work/meta-2026-12-03/recount.py): set styles vs player archetypes, Footsies Enjoyer as the expected player archetype and Fundamentalist as the expected set style, a spectra table with the four new spectra (Neutral, Offense mix, Defense method, Button economy), Composure, Adaptability and Variety marked set-only, character-adjusted scores, refreshed per-game numbers and prediction accuracy, and the MR-band and upset findings (obs-0055, obs-0056) folded in. Part 2 (How Street Fighter plays) rewritten from scratch: turns, neutral, offense and defense, punishing and conversion, the Drive economy, reads and conditioning, adaptation, and what wins in order, tied to the data.
+
 ## 2026-12-03 (obs-0056, share and raw)
 - obs-0056 (winning): what predicts the set winner, overall and per MR band, without .shog's sets, with share (% of sets the winner is higher) and raw (winner / loser) numbers.
 - obs-0055: added share numbers (underdog vs favourite in the same upset sets) next to the raw ones.
