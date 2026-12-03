@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-03 (obs-0054)
+- obs-0054 (winning): RiddlesMK (Canada) flagged notable, revising obs-0053. 16 notables with 5+ sets: all land more counter hits; 15 of 16 out-damage per press and out-corner (3Dolla the exception).
+- sf6-meta-description.md: notable-player and Space lines recounted with 16 players; 49 flagged notables (RiddlesMK, kincho, Bloo, Bjr. and AmyDARC added).
+
 ## 2026-12-03 (obs-0053)
 - obs-0053 (winning): 115 new Quick-reviewed sets (LeviHakai., 3Dolla, RiddlesMK). All three lose with more mid-range counter hits taken and more throws from the opponent, as 2BASSA and Shuto did; 3Dolla (Alex) is the first notable cornered more than cornering.
 - sf6-meta-description.md: recounted at 709 complete sets: archetype win rates, prediction accuracy (68% of 557), higher-MR baseline (67% of 546), Resource use / Cash-in / Space, Adaptability; notable-player line now covers 15 players and the Space line has the 3Dolla exception. The per-game winner-vs-loser differences (damage per press, counter hits, throws...) weren't recounted.
