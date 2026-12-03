@@ -2,6 +2,11 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-03 (obs-0056, share and raw)
+- obs-0056 (winning): what predicts the set winner, overall and per MR band, without .shog's sets, with share (% of sets the winner is higher) and raw (winner / loser) numbers.
+- obs-0055: added share numbers (underdog vs favourite in the same upset sets) next to the raw ones.
+- sf6-meta-description.md: Set winner by MR band line; upsets line gets the shares.
+
 ## 2026-12-03 (obs-0055)
 - obs-0055 (winning): MR upsets without .shog's sets. The underdog wins on damage per press, punishes and counter hits; the favourite's anti-air and punishing collapse. Jumps are the neutral skip that matters; pressure Drive Rush cancels don't help.
 - sf6-meta-description.md: Upsets line under What the data says so far.
