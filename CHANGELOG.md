@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-03 (getting started)
+- getting-started.md (new): setting up Claude Code and the SHOTOKAN plugin, REFramework capture, batch recording, reviews, a local Docker MCP server over your own sf6.db, and connecting to the site's MCP server with a token. Linked from the README.
+
 ## 2026-12-03 (obs-0054)
 - obs-0054 (winning): RiddlesMK (Canada) flagged notable, revising obs-0053. 16 notables with 5+ sets: all land more counter hits; 15 of 16 out-damage per press and out-corner (3Dolla the exception).
 - sf6-meta-description.md: notable-player and Space lines recounted with 16 players; 49 flagged notables (RiddlesMK, kincho, Bloo, Bjr. and AmyDARC added).
