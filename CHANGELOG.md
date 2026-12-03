@@ -2,7 +2,11 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
-## 2026-12-02
+## 2026-12-02 (obs-0052)
+- obs-0052 (winning): Shuto's 34 sets (100 games, Quick reviews). Lost sets took 5,921 mid-range counter-hit damage a game against 3,841 in wins, the same split as 2BASSA (obs-0045); Shuto has the narrowest counter-hit edge of the 13 notables with 5+ sets and wins on damage per press and the corner.
+- sf6-meta-description.md: recounted at 588 complete sets: archetype win rates, prediction accuracy (70% of 424), higher-MR baseline (67% of 438), clearest differences, Adaptability; notable-player line now covers 13 players (44 flagged).
+
+## 2026-12-02 (recount at 549)
 - sf6-meta-description.md: recounted at 549 complete sets (47 new from Enzo): archetype win rates, prediction accuracy, higher-MR baseline, Adaptability, Resource use, Cash-in, Space. No new observation: the shifts are small and in the same direction.
 
 ## 2026-12-01 (obs-0051)
