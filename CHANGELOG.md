@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-03 (obs-0053)
+- obs-0053 (winning): 115 new Quick-reviewed sets (LeviHakai., 3Dolla, RiddlesMK). All three lose with more mid-range counter hits taken and more throws from the opponent, as 2BASSA and Shuto did; 3Dolla (Alex) is the first notable cornered more than cornering.
+- sf6-meta-description.md: recounted at 709 complete sets: archetype win rates, prediction accuracy (68% of 557), higher-MR baseline (67% of 546), Resource use / Cash-in / Space, Adaptability; notable-player line now covers 15 players and the Space line has the 3Dolla exception. The per-game winner-vs-loser differences (damage per press, counter hits, throws...) weren't recounted.
+
 ## 2026-12-02 (obs-0052)
 - obs-0052 (winning): Shuto's 34 sets (100 games, Quick reviews). Lost sets took 5,921 mid-range counter-hit damage a game against 3,841 in wins, the same split as 2BASSA (obs-0045); Shuto has the narrowest counter-hit edge of the 13 notables with 5+ sets and wins on damage per press and the corner.
 - sf6-meta-description.md: recounted at 588 complete sets: archetype win rates, prediction accuracy (70% of 424), higher-MR baseline (67% of 438), clearest differences, Adaptability; notable-player line now covers 13 players (44 flagged).
