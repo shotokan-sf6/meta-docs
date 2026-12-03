@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-03 (obs-0055)
+- obs-0055 (winning): MR upsets without .shog's sets. The underdog wins on damage per press, punishes and counter hits; the favourite's anti-air and punishing collapse. Jumps are the neutral skip that matters; pressure Drive Rush cancels don't help.
+- sf6-meta-description.md: Upsets line under What the data says so far.
+
 ## 2026-12-03 (getting started)
 - getting-started.md (new): setting up Claude Code and the SHOTOKAN plugin, REFramework capture, batch recording, reviews, a local Docker MCP server over your own sf6.db, and connecting to the site's MCP server with a token. Linked from the README.
 
