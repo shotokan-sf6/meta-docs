@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-04 (movement spectra, style labels)
+- obs-0057: movement style (five new movement spectra) doesn't separate set winners from losers (48-53%); what matters is whether the movement wins the corner (Herder 69% vs Walks into trouble 10%). Labels built on damage per press, cash-in or space carry the result.
+- sf6-meta-description.md: Initiative redefined (share of neutral exchanges started); new Press value and movement spectra rows; style labels for the consistent winner.
+
 ## 2026-12-03 (meta description regenerated)
 - sf6-meta-description.md Part 1 regenerated from the 711-set recount after spectra v2 (work/meta-2026-12-03/recount.py): set styles vs player archetypes, Footsies Enjoyer as the expected player archetype and Fundamentalist as the expected set style, a spectra table with the four new spectra (Neutral, Offense mix, Defense method, Button economy), Composure, Adaptability and Variety marked set-only, character-adjusted scores, refreshed per-game numbers and prediction accuracy, and the MR-band and upset findings (obs-0055, obs-0056) folded in. Part 2 (How Street Fighter plays) rewritten from scratch: turns, neutral, offense and defense, punishing and conversion, the Drive economy, reads and conditioning, adaptation, and what wins in order, tied to the data.
 

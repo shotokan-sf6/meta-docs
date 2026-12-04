@@ -4,9 +4,10 @@
 
 This is the player I'd expect to win most of their sets over time, against many opponents and characters. It isn't the most exciting player in any one game. It's the player whose bad nights still look like wins.
 
-**Two labels (since 3 Dec 2026):**
+**Three labels (since 3-4 Dec 2026):**
 - **Set style:** how someone played one set (Aggressive, Balanced, Defensive or Fundamentalist). It moves from set to set.
 - **Player archetype:** pooled over 5+ sets on one character, measured against that character's average. The ten archetypes are Rushdown, Footsies Enjoyer, Space controller, Counter-puncher, Observer, Wall, Maniac, Zoner, Grappler and Balanced.
+- **Style labels (4 Dec):** names for pairs of spectra when both lean clearly (e.g. Herder, Converter, Gun-shy); see the table below.
 
 **Expected player archetype:** **Footsies Enjoyer**, or **Balanced** with a lean that fits the character (a grappler leans Grappler, a zoner leans Zoner).
 - The five Footsies Enjoyer pools won 72 of 88 sets (82%), the best record of any archetype.
@@ -24,7 +25,7 @@ Since 3 Dec 2026, every spectrum except Composure, Adaptability and Variety is s
 | Temperament (offense): Impulsive ↔ Mindful | **3-4** | Uses plus frames on purpose: frame traps when the defender mashes, staggers when they delay, a throw when they just block. Rarely presses again into a minus situation. (Data: 3.15 vs 3.03, 53%.) |
 | Adaptability: Inelastic ↔ Elastic *(set only)* | **5 in the sets they win** | Anything that got counter-hit or punished in game 1 shows up less in game 2, and gets re-tested later rather than dropped forever. (Data: winners 3.39 vs 2.92, 63%. It describes the set: only 6% of its spread is between players.) |
 | Risk tolerance: Low ↔ High | **3** | Wake-up reversals mainly when they kill or swing the round, and Drive Impact as a punish or a read rather than a habit. Takes the throw midscreen, and gambles when losing and the gamble wins the round. (Data: 3.22 vs 2.96, 59%. The extra risk is mostly Drive spent on hits; see Resource use.) |
-| Initiative: Reactive ↔ Proactive | **3** | Walks forward and claims space, but doesn't run into pokes. Lets the opponent make the first mistake at the edge of their range, then punishes it. (Data: 2.93 vs 3.05, winner higher in only 48%. Who starts exchanges doesn't decide sets; what each press earns does.) |
+| Initiative: Reactive ↔ Proactive | **3** | Lets the opponent make the first mistake at the edge of their range, then punishes it; doesn't need to start every exchange. (Redefined 4 Dec as the share of neutral exchanges they start; forward walking moved to Direction. Data: 2.76 vs 2.93, winner higher in only 47%. Who starts exchanges doesn't decide sets; what each press earns does.) |
 | Composure: Steady ↔ Tilts *(set only)* | **1** | Plays the same after a 3,000 combo or a lost round. (Data reads the wrong way: winners 3.13 vs 2.87, likely because they have more to do after landing a big combo. A measure to fix.) |
 | Variety: Scripted ↔ Mixed *(set only)* | **3-4** | Has a default for each common situation (a "checkpoint") and mixes it when the opponent shows they've learned it. (Redefined 3 Dec as spread within a kind of choice: which button after blocking, which non-risky wake-up option. Data: 3.10 vs 2.96, 54%. Only 7% of its spread is between players, so it's read per set.) |
 | Resource use: Conservative ↔ Spendthrift | **4** | Spends Drive where it pays (a hit-confirmed Drive Rush cancel, a corner carry, a burnout that ends the round) and keeps enough back to defend. Rarely ends a round with a full super gauge. (Data: 3.81 vs 2.60, 81%, the widest gap of any spectrum.) |
@@ -34,6 +35,14 @@ Since 3 Dec 2026, every spectrum except Composure, Adaptability and Variety is s
 | Offense mix: Strikes ↔ Throws | **3-4** | A throw is part of the default offense once the opponent respects strikes. (New 3 Dec. Data: 3.43 vs 3.24, 55%, over 283 sets with enough openings. Raw throws separate more: 2.06 vs 1.52 a game, 65%.) |
 | Defense method: Blocks ↔ Parries | **3** | Blocks by default. Parries and Drive Reversals are tools, not the defense. (New 3 Dec. Data: 2.84 vs 2.97, winner higher in only 47%: losers lean a little more on parry and Drive Reversal; see Drive Reversals below.) |
 | Button economy: Patient ↔ Busy | **3** | Presses about as much as anyone. What matters is what each press earns. (New 3 Dec, Theory #4. Data: 3.12 vs 2.97, 58%. Decision presses per round are almost even, 12.7 vs 12.4, while damage per press is 726 vs 508.) |
+| Press value: Low ↔ High | **4-5** | Each decision press earns damage: whiff punishes, counter hits and conversions, not buttons into blocks. (New 4 Dec: damage per decision press. Data: 3.98 vs 2.44, 88%, but it is close to the result itself, so read it as where the winning shows, not why.) |
+| Footwork rhythm: Stutter-stepper ↔ Glider | **any** | Moves however suits the character and the player. (New 4 Dec, from neutral movement in the captures. Data: 2.66 vs 2.72, 49%.) |
+| Direction: Advancer ↔ Retreater | **any, as long as it wins the corner** | Walking forward pays only when the threat behind it pushes the opponent back. (New 4 Dec. Data: 2.83 vs 2.88, 49%. Paired with Space, the Herder who advances and takes ground wins 69% of sets and the advancer who still gets cornered 10%; obs-0057.) |
+| Neutral posture: Crouched ↔ Upright | **any** | (New 4 Dec. Data: 3.23 vs 3.05, 53%. Rarely crouching is a tell for lows, not a weakness by itself.) |
+| Gap-closing: Walks in ↔ Dashes / rushes in | **any** | (New 4 Dec: forward dashes and raw Drive Rushes. Data: 2.97 vs 2.89, 51%.) |
+| Escape: Holds ground ↔ Back-dasher | **any** | (New 4 Dec: back dashes. Data: 3.17 vs 3.12, 51%. Movement style describes a player; it doesn't separate winners from losers, obs-0057.) |
+
+**Style labels (since 4 Dec 2026)** name pairs of spectra when both lean clearly. The consistent winner's likely labels are **Converter** (spends a lot and it lands: 87% of sets won without .shog's), **Bully** or **Observer-sniper** (presses that pay, busy or patient: 92% and 66%) and **Herder** or **Controller** (takes the corner walking forward or back: 69% and 77%). Labels that use Press value, Cash-in or Space carry part of the result. The movement labels on their own (Slippery, Fencer, Bailer, Planted, Rusher, Footsie player...) win 44-57%. Small edges: Stagger player 64% and Shimmy player 59% against Throw-looper 53%; Reversal gambler 59% against Gun-shy 44% (obs-0057).
 
 ### What their games look like
 Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets where the winner was higher.
