@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-04 (obs-0058, 2MK Drive Rush cancels)
+- obs-0058: 2MK~Drive Rush break-even combo rates for the 15 characters with a cancellable 2MK; most clear it, Juri and Chun-Li players don't; player-sets above break-even win 67% of sets, below it 43%.
+- sf6-meta-description.md: the 2MK~Drive Rush finding under Drive.
+
 ## 2026-12-04 (movement spectra, style labels)
 - obs-0057: movement style (five new movement spectra) doesn't separate set winners from losers (48-53%); what matters is whether the movement wins the corner (Herder 69% vs Walks into trouble 10%). Labels built on damage per press, cash-in or space carry the result.
 - sf6-meta-description.md: Initiative redefined (share of neutral exchanges started); new Press value and movement spectra rows; style labels for the consistent winner.
