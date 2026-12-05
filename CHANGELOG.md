@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-04 (obs-0059, 2MK Drive Rush cancels updated)
+- obs-0059: the 2MK~Drive Rush break-even numbers rerun on 3,273 cancels (393 more, mostly Chun-Li); Chun-Li's break-even rises to 64% and stays below it; set win rate by combo rate 65% / 59% / 44%.
+- sf6-meta-description.md: the 2MK~Drive Rush line updated.
+
 ## 2026-12-04 (obs-0058, 2MK Drive Rush cancels)
 - obs-0058: 2MK~Drive Rush break-even combo rates for the 15 characters with a cancellable 2MK; most clear it, Juri and Chun-Li players don't; player-sets above break-even win 67% of sets, below it 43%.
 - sf6-meta-description.md: the 2MK~Drive Rush finding under Drive.

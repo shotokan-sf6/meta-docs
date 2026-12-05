@@ -60,7 +60,7 @@ Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets 
   - Combo Drive Rush cancels: 1.66 vs 0.92 a game, 73%.
   - Raw Drive Rush: 3.83 vs 3.16, 60%.
   - Pressure cancels on block: even, 0.98 vs 0.97.
-  - 2MK~Drive Rush (characters with a cancellable 2MK): it pays when about half the cancels become combos (from 1 in 8 for Cammy on damage alone to about 60% for Juri, whose Drive buys more elsewhere). Player-sets above their character's break-even win 67% of sets, below it 43% (obs-0058).
+  - 2MK~Drive Rush (characters with a cancellable 2MK): it pays when about half the cancels become combos (from 1 in 8 for Cammy on damage alone to about 60% for Juri, whose Drive buys more elsewhere). Chun-Li's break-even is higher still (64%: its Drive buys a lot from confirmed hits). Player-sets above their character's break-even win 65% of sets, below it 44% (obs-0058, updated in obs-0059 with 3,273 cancels).
   - Burnouts lean only slightly to the loser: 0.58 vs 0.65 a game, not counting a burnout spent on a combo that kills (obs-0047).
   - Drive Reversals: 0.21 vs 0.26 a game, though most sets have none.
 - **Lethals:** they finish the round when they can. Lethal chances (a combo where a route their character has landed would kill) convert 87% of the time from 1800 MR up, against 79-80% below. The drops are mostly unconfirmed counter hits, and nearly half needed no meter (obs-0048). Within a set, conversion barely separates winner and loser: 89% vs 87%.
