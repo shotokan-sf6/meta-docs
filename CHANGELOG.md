@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-06 (obs-0060, new notables and recount)
+- obs-0060: Psycho (Kimberly, US), LeShar (Luke / Ed, South Korea) and KT_DakCorgi (C. Viper, South Korea) flagged notable after 100-game Quick-review batches; with 21 notables of 5+ sets the counter-hit edge holds for 20 (HAITANI the exception); KT_DakCorgi wins with almost no combo Drive Rush cancels; the winner-vs-loser recount over 946 sets keeps its order and burnouts now separate (winner higher in 42%).
+- sf6-meta-description.md: the burnout line and the notable-player counts updated.
+
 ## 2026-12-04 (obs-0059, 2MK Drive Rush cancels updated)
 - obs-0059: the 2MK~Drive Rush break-even numbers rerun on 3,273 cancels (393 more, mostly Chun-Li); Chun-Li's break-even rises to 64% and stays below it; set win rate by combo rate 65% / 59% / 44%.
 - sf6-meta-description.md: the 2MK~Drive Rush line updated.

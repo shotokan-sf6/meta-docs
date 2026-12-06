@@ -61,7 +61,7 @@ Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets 
   - Raw Drive Rush: 3.83 vs 3.16, 60%.
   - Pressure cancels on block: even, 0.98 vs 0.97.
   - 2MK~Drive Rush (characters with a cancellable 2MK): it pays when about half the cancels become combos (from 1 in 8 for Cammy on damage alone to about 60% for Juri, whose Drive buys more elsewhere). Chun-Li's break-even is higher still (64%: its Drive buys a lot from confirmed hits). Player-sets above their character's break-even win 65% of sets, below it 44% (obs-0058, updated in obs-0059 with 3,273 cancels).
-  - Burnouts lean only slightly to the loser: 0.58 vs 0.65 a game, not counting a burnout spent on a combo that kills (obs-0047).
+  - Burnouts lean to the loser: 0.53 vs 0.64 a game, and the winner burns out more in only 42% of sets (946 sets, 6 Dec; it was 47% on 3 Dec). The gap grew with high-MR sets, where winners burn out much less. A burnout spent on a combo that kills isn't counted (obs-0047, obs-0060).
   - Drive Reversals: 0.21 vs 0.26 a game, though most sets have none.
 - **Lethals:** they finish the round when they can. Lethal chances (a combo where a route their character has landed would kill) convert 87% of the time from 1800 MR up, against 79-80% below. The drops are mostly unconfirmed counter hits, and nearly half needed no meter (obs-0048). Within a set, conversion barely separates winner and loser: 89% vs 87%.
 - **Throws:** part of the default offense. Winners throw 2.06 times a game to the loser's 1.52 (65%). Throws matter most below 1400 MR and from 1700 up, not at 1400-1699 (obs-0056).
@@ -133,11 +133,11 @@ From 711 complete reviewed sets (winner vs loser of the same set, unweighted, as
 - **Predictions:** blind pre-set predictions picked the winner in 69% of 539 graded blind sets: Low confidence 59% (164 of 279), Medium 74% (125 of 169), High 93% (83 of 89). Picking the higher-MR player was right in 67% of the 546 sets where both MRs are known. Many recent sets are strangers on Buckler with only MR to go on, and Low-confidence calls are not much better than a coin flip. So the predictions help most with the deciding factors (obs-0042, obs-0044).
 - **Fireball Drive Rush:** across the fireball characters, a fireball into Drive Rush netted +156 damage per use for 1.3 Drive bars, against +224 for a raw Drive Rush at about 1 bar. Rounds where a player's fireball rushes netted positive were won 60.5% of the time (obs-0027). What decides it is the button after the first blocked one: a low or a throw, not a second mid strike.
 - **Measure to fix:** Composure reads the wrong way: winners score as tilting more, 3.13 vs 2.87.
-- **Notable players** (49 flagged, median MR about 2040 vs 1920 for their opponents in paired sets; obs-0041, obs-0043, obs-0044, obs-0054, recounted 2026-12-03 with LeviHakai., 3Dolla and RiddlesMK). Of the sixteen with five or more sets against non-notable opponents:
-  - All sixteen land more counter hits.
-  - Fifteen do more damage per press, corner more than they're cornered (3Dolla is the exception) and spend more super.
-  - Eleven throw more, parry more and use more combo Drive Rush cancels.
-  - Ten anti-air more.
+- **Notable players** (70 flagged, median MR about 2040 vs 1920 for their opponents in paired sets; obs-0041, obs-0043, obs-0044, obs-0054, obs-0060, recounted 2026-12-06 with Psycho, LeShar and KT_DakCorgi). Of the twenty-one with five or more sets against non-notable opponents:
+  - Twenty land more counter hits (HAITANI is the exception, winning on damage per press and combo cancels).
+  - Twenty do more damage per press (Broski is the exception), corner more than they're cornered (3Dolla is the exception) and spend more super.
+  - Sixteen throw more; fifteen parry more and use more combo Drive Rush cancels. KT_DakCorgi's C. Viper wins with almost none (0.04 a round vs 0.35).
+  - Fourteen anti-air more. Only four burn out more than their opponents.
 - **How notable players lose sets:**
   - LeviHakai., 3Dolla and RiddlesMK lose the way 2BASSA and Shuto do: more mid-range counter hits taken (about 5,200-5,500 a game in losses against 4,000-4,700 in wins) and more throws from the opponent (obs-0053).
   - Shuto (Ryu / Akuma, about 2,240 MR) has the narrowest counter-hit edge (1.65 vs 1.62 a round), and anti-airs and parries less than the opponents. Shuto wins on damage per press and the corner. Shuto's lost sets took 5,921 mid-range counter-hit damage a game to 3,841 in wins, the same split as 2BASSA's (obs-0052).
