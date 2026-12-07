@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-06 (obs-0061, four more notable batches)
+- obs-0061: Quick reviews of 392 ranked games (noahtheprodigy, Dogura, SpaceBoy, Punk; 174 sets). Dogura and SpaceBoy flagged notable. With 25 notables of 5+ sets the counter-hit and damage-per-press edges hold for 24; Dogura is the second notable (after 3Dolla) not to out-corner the opponents; the recount over 1,105 sets keeps its order.
+- sf6-meta-description.md: the burnout, Space and notable-player lines updated.
+
 ## 2026-12-06 (obs-0060, new notables and recount)
 - obs-0060: Psycho (Kimberly, US), LeShar (Luke / Ed, South Korea) and KT_DakCorgi (C. Viper, South Korea) flagged notable after 100-game Quick-review batches; with 21 notables of 5+ sets the counter-hit edge holds for 20 (HAITANI the exception); KT_DakCorgi wins with almost no combo Drive Rush cancels; the winner-vs-loser recount over 946 sets keeps its order and burnouts now separate (winner higher in 42%).
 - sf6-meta-description.md: the burnout line and the notable-player counts updated.

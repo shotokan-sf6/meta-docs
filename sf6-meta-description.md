@@ -57,11 +57,11 @@ Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets 
   - In a matchup built on jumps it can decide the set: Cheez's Juri landed 33 Tensenrin anti-airs to the opponents' 9 over ten sets.
   - In upsets, the favourite's anti-air collapses from 44% to 29% (obs-0055).
 - **Drive:** spent on hits and kept out of gapped blockstrings.
-  - Combo Drive Rush cancels: 1.66 vs 0.92 a game, 73%.
+  - Combo Drive Rush cancels: 1.65 vs 0.92 a game, 73%.
   - Raw Drive Rush: 3.83 vs 3.16, 60%.
   - Pressure cancels on block: even, 0.98 vs 0.97.
   - 2MK~Drive Rush (characters with a cancellable 2MK): it pays when about half the cancels become combos (from 1 in 8 for Cammy on damage alone to about 60% for Juri, whose Drive buys more elsewhere). Chun-Li's break-even is higher still (64%: its Drive buys a lot from confirmed hits). Player-sets above their character's break-even win 65% of sets, below it 44% (obs-0058, updated in obs-0059 with 3,273 cancels).
-  - Burnouts lean to the loser: 0.53 vs 0.64 a game, and the winner burns out more in only 42% of sets (946 sets, 6 Dec; it was 47% on 3 Dec). The gap grew with high-MR sets, where winners burn out much less. A burnout spent on a combo that kills isn't counted (obs-0047, obs-0060).
+  - Burnouts lean to the loser: 0.54 vs 0.62 a game, and the winner burns out more in only 44% of sets (1,105 sets, 6 Dec; it was 47% on 3 Dec). The gap grew with high-MR sets, where winners burn out much less. A burnout spent on a combo that kills isn't counted (obs-0047, obs-0060, obs-0061).
   - Drive Reversals: 0.21 vs 0.26 a game, though most sets have none.
 - **Lethals:** they finish the round when they can. Lethal chances (a combo where a route their character has landed would kill) convert 87% of the time from 1800 MR up, against 79-80% below. The drops are mostly unconfirmed counter hits, and nearly half needed no meter (obs-0048). Within a set, conversion barely separates winner and loser: 89% vs 87%.
 - **Throws:** part of the default offense. Winners throw 2.06 times a game to the loser's 1.52 (65%). Throws matter most below 1400 MR and from 1700 up, not at 1400-1699 (obs-0056).
@@ -69,7 +69,7 @@ Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets 
   - Within a character it can be the gap between levels. Broski's A.K.I. (about 2,000 MR) threw 1.6 times a round and looped the throw after knockdowns 80 times in 20 sets. Zastorial's (about 1,530 MR) threw 0.7 times and looped it 13 times in 15 (obs-0026).
 - **Defense:** they hold block only a little more than losers: 22% vs 21% after a blocked string, 22% vs 19% on wake-up. But they take less of their damage on wake-up (11% of damage taken vs 12%). The difference is the wake-up option they pick, not how often they block.
 - **Matchup rules:** some characters change what defense costs. Arjun's blocked pressure leaves white (recoverable) health that his next hit cashes in: 24-36% of his damage came that way in every reviewed Arjun set. Damage in the data counts that white health (since 23 Nov 2026).
-- **Space:** the set winner takes more ground in 77% of sets. 15 of the 16 notable players with enough sets corner more than they're cornered (obs-0041); the exception is 3Dolla's command-grab Alex, cornered more even in wins (obs-0053). In upsets the corner matters less: the underdog out-corners the favourite in only 55% (obs-0055).
+- **Space:** the set winner takes more ground in 76% of sets. 23 of the 25 notable players with enough sets corner more than they're cornered (obs-0041, obs-0061); the exceptions are 3Dolla's command-grab Alex, cornered more even in wins (obs-0053), and Dogura's Akuma, even on the corner against evenly matched Japanese ranked opponents. In upsets the corner matters less: the underdog out-corners the favourite in only 55% (obs-0055).
 - **Adaptation:** when they lose a game, the next game shows a specific change (e.g. "stopped teching, started back-jumping in the corner"), tagged *New* or *Improved*.
 - **Comebacks:** they come back from 0-1 often, because they treat the first game as information.
 
@@ -133,11 +133,12 @@ From 711 complete reviewed sets (winner vs loser of the same set, unweighted, as
 - **Predictions:** blind pre-set predictions picked the winner in 69% of 539 graded blind sets: Low confidence 59% (164 of 279), Medium 74% (125 of 169), High 93% (83 of 89). Picking the higher-MR player was right in 67% of the 546 sets where both MRs are known. Many recent sets are strangers on Buckler with only MR to go on, and Low-confidence calls are not much better than a coin flip. So the predictions help most with the deciding factors (obs-0042, obs-0044).
 - **Fireball Drive Rush:** across the fireball characters, a fireball into Drive Rush netted +156 damage per use for 1.3 Drive bars, against +224 for a raw Drive Rush at about 1 bar. Rounds where a player's fireball rushes netted positive were won 60.5% of the time (obs-0027). What decides it is the button after the first blocked one: a low or a throw, not a second mid strike.
 - **Measure to fix:** Composure reads the wrong way: winners score as tilting more, 3.13 vs 2.87.
-- **Notable players** (70 flagged, median MR about 2040 vs 1920 for their opponents in paired sets; obs-0041, obs-0043, obs-0044, obs-0054, obs-0060, recounted 2026-12-06 with Psycho, LeShar and KT_DakCorgi). Of the twenty-one with five or more sets against non-notable opponents:
-  - Twenty land more counter hits (HAITANI is the exception, winning on damage per press and combo cancels).
-  - Twenty do more damage per press (Broski is the exception), corner more than they're cornered (3Dolla is the exception) and spend more super.
-  - Sixteen throw more; fifteen parry more and use more combo Drive Rush cancels. KT_DakCorgi's C. Viper wins with almost none (0.04 a round vs 0.35).
-  - Fourteen anti-air more. Only four burn out more than their opponents.
+- **Notable players** (70 flagged, median MR about 2040 vs 1920 for their opponents in paired sets; obs-0041, obs-0043, obs-0044, obs-0054, obs-0060, obs-0061, recounted 2026-12-06 with noahtheprodigy, Dogura and SpaceBoy). Of the twenty-five with five or more sets against non-notable opponents:
+  - Twenty-four land more counter hits (HAITANI is the exception, winning on damage per press and combo cancels) and twenty-four do more damage per press (Broski is the exception).
+  - Twenty-three corner more than they're cornered (3Dolla and Dogura are the exceptions) and spend more super.
+  - Nineteen throw more and use more combo Drive Rush cancels (KT_DakCorgi's C. Viper wins with almost none: 0.04 a round vs 0.35); seventeen parry more.
+  - Sixteen anti-air more. Only six burn out more than their opponents.
+  - noahtheprodigy's Luke has the biggest cornering gap (35% of the round vs 8%) and throws almost three times as often as the opponents. Dogura (20 of 40 sets, even MR) shows the edges shrinking to almost nothing between evenly matched high-MR players (obs-0061).
 - **How notable players lose sets:**
   - LeviHakai., 3Dolla and RiddlesMK lose the way 2BASSA and Shuto do: more mid-range counter hits taken (about 5,200-5,500 a game in losses against 4,000-4,700 in wins) and more throws from the opponent (obs-0053).
   - Shuto (Ryu / Akuma, about 2,240 MR) has the narrowest counter-hit edge (1.65 vs 1.62 a round), and anti-airs and parries less than the opponents. Shuto wins on damage per press and the corner. Shuto's lost sets took 5,921 mid-range counter-hit damage a game to 3,841 in wins, the same split as 2BASSA's (obs-0052).
