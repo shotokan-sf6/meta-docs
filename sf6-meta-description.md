@@ -62,12 +62,13 @@ Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets 
   - Pressure cancels on block: even, 0.98 vs 0.97.
   - 2MK~Drive Rush (characters with a cancellable 2MK): it pays when about half the cancels become combos (from 1 in 8 for Cammy on damage alone to about 60% for Juri, whose Drive buys more elsewhere). Chun-Li's break-even is higher still (64%: its Drive buys a lot from confirmed hits). Player-sets above their character's break-even win 65% of sets, below it 44% (obs-0058, updated in obs-0059 with 3,273 cancels).
   - Burnouts lean to the loser: 0.54 vs 0.62 a game, and the winner burns out more in only 44% of sets (1,105 sets, 6 Dec; it was 47% on 3 Dec). The gap grew with high-MR sets, where winners burn out much less. A burnout spent on a combo that kills isn't counted (obs-0047, obs-0060, obs-0061).
-  - Drive Reversals: 0.21 vs 0.26 a game, though most sets have none.
+  - Drive Reversals: 0.21 vs 0.26 a game, though most sets have none. The difference is all on wake-up (losers 0.051 a round vs 0.030; the winner is higher in only 117 of 315 sets). In blockstun it's even (0.059 vs 0.057), and aimed at a pressure Drive Rush cancel or a blocked special it hits 93-94% of the time; against lights and mediums about half get blocked (obs-0062).
 - **Lethals:** they finish the round when they can. Lethal chances (a combo where a route their character has landed would kill) convert 87% of the time from 1800 MR up, against 79-80% below. The drops are mostly unconfirmed counter hits, and nearly half needed no meter (obs-0048). Within a set, conversion barely separates winner and loser: 89% vs 87%.
 - **Throws:** part of the default offense. Winners throw 2.06 times a game to the loser's 1.52 (65%). Throws matter most below 1400 MR and from 1700 up, not at 1400-1699 (obs-0056).
   - When a throw-led player stops throwing, their offense shrinks to whatever the opponent is ready for. AZ_Young02 vs PepsiHeart: 15 throws in games 1-4 went 3-1, none in games 5-7 went 0-3, and 5 in games 8-9 went 2-0.
   - Within a character it can be the gap between levels. Broski's A.K.I. (about 2,000 MR) threw 1.6 times a round and looped the throw after knockdowns 80 times in 20 sets. Zastorial's (about 1,530 MR) threw 0.7 times and looped it 13 times in 15 (obs-0026).
 - **Defense:** they hold block only a little more than losers: 22% vs 21% after a blocked string, 22% vs 19% on wake-up. But they take less of their damage on wake-up (11% of damage taken vs 12%). The difference is the wake-up option they pick, not how often they block.
+  - Invincible reversals (OD DPs and invincible supers) don't separate winners from losers: about 5.7% of wake-ups for both. Notables use them on about 5% of wake-ups (median 4.8%, none above 11%), a little more when the attacker has committed (a meaty started, a Drive Rush spent, cornered), and after a baited one they reverse again on 22% of the next wake-ups, against 5-6% after one that landed (obs-0062).
 - **Matchup rules:** some characters change what defense costs. Arjun's blocked pressure leaves white (recoverable) health that his next hit cashes in: 24-36% of his damage came that way in every reviewed Arjun set. Damage in the data counts that white health (since 23 Nov 2026).
 - **Space:** the set winner takes more ground in 76% of sets. 23 of the 25 notable players with enough sets corner more than they're cornered (obs-0041, obs-0061); the exceptions are 3Dolla's command-grab Alex, cornered more even in wins (obs-0053), and Dogura's Akuma, even on the corner against evenly matched Japanese ranked opponents. In upsets the corner matters less: the underdog out-corners the favourite in only 55% (obs-0055).
 - **Adaptation:** when they lose a game, the next game shows a specific change (e.g. "stopped teching, started back-jumping in the corner"), tagged *New* or *Improved*.
@@ -98,7 +99,7 @@ From 711 complete reviewed sets (winner vs loser of the same set, unweighted, as
   | Adaptability | 63% |
   | Anti-airs, raw Drive Rush | 60% |
 
-  Winners also take less damage on wake-up and use fewer Drive Reversals.
+  Winners also take less damage on wake-up and use fewer wake-up Drive Reversals (in blockstun it's even; obs-0062).
 - **No difference:**
   - Pressure Drive Rush cancels.
   - Throw techs.
@@ -146,6 +147,7 @@ From 711 complete reviewed sets (winner vs loser of the same set, unweighted, as
   - Kilzyou's five sets against Broski went to whoever's throw game showed up: 8-9 throws won, 1-3 lost (obs-0043).
   - 2BASSA (24-16 over 41 sets) won when taking fewer mid-range counter hits (3,880 a game against 6,156 in losses) and anti-airing twice as often. 2BASSA's throw count barely moved; the opponent's did (obs-0045).
   - Paladin (Ryu, 22-16 over 40 sets) is one of the two who don't out-throw their opponents. Paladin's lost sets are the ones where the opponent pressed, threw and jumped more, and Paladin was opened up on block almost twice as much (obs-0046).
+- **Oki (Cammy and Mai, obs-0063):** notable Cammys and Mais lose fewer oki exchanges than other players of the character (13% vs 17% for Cammy, 10% vs 15% for Mai) with about the same success. They meaty-throw more and meaty-light less, stop after a blocked meaty about a quarter of the time, throw after a wake-up Drive Parry, and (Mai) start with 4HK and cover the wake-up with a fan after throws and SA1. They aren't more varied: everyone repeats an oki option on the next knockdown only 11-23% of the time.
 - **Round openers:** in ranked, .shog's opponents land the first hit in 61% of rounds (49% across all of .shog's sets). The first hit alone isn't decisive; the expensive openers are counter hits on a mid-range button.
 
 The live numbers are on SHOTOKAN Web's What winning players do page; this section is updated as the data grows (`work/meta-2026-12-03/recount.py`).

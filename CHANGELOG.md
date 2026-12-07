@@ -2,6 +2,11 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-06 (obs-0062 and obs-0063, reversals and oki)
+- obs-0062: every Drive Reversal and wake-up in 3,107 games. Drive Reversal in blockstun against pressure Drive Rush cancels and blocked specials hits 93-94%; the wake-up Drive Reversal is the losing player's habit (blockstun is even between winner and loser). Notables use invincible reversals on about 5% of wake-ups and rarely repeat one that was baited. Invulnerability from the SuperCombo wiki for all 32 characters.
+- obs-0063: oki after every Cammy and Mai knockdown. Notables lose fewer oki exchanges: more meaty throws, fewer meaty lights, a stop after a blocked meaty, the throw after a wake-up parry, Mai's 4HK meaty and fan setups. Variety doesn't separate them.
+- sf6-meta-description.md: the Drive Reversal and defense lines revised, a new oki line.
+
 ## 2026-12-06 (obs-0061, four more notable batches)
 - obs-0061: Quick reviews of 392 ranked games (noahtheprodigy, Dogura, SpaceBoy, Punk; 174 sets). Dogura and SpaceBoy flagged notable. With 25 notables of 5+ sets the counter-hit and damage-per-press edges hold for 24; Dogura is the second notable (after 3Dolla) not to out-corner the opponents; the recount over 1,105 sets keeps its order.
 - sf6-meta-description.md: the burnout, Space and notable-player lines updated.
