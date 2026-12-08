@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-08 (obs-0065, archetypes v2)
+- obs-0065: the old set styles mostly recorded who won (Fundamentalist was built on counter hits; Defensive won 20%), and player archetypes flipped between halves of a player's sets; v2 measures choices against the character and the MR band, needs 10+ sets, and shows a close second as "A / B". Below 1600 players Drive Impact, whiff and press on defense more than others on their character; 2000+ players jump and gamble less.
+- sf6-meta-description.md: set style and player archetype definitions rewritten for v2; expected archetype and set style, and the data lines, recounted.
+
 ## 2026-12-08 (obs-0064, sub-1800 swing and recount)
 - obs-0064: three training-group players below 1800 MR (Akuma, Blanka, Juri; 113 sets, Full reviews) all swing on close punishes and anti-airs between the sets that went their way and the others, with combo Drive Rush cancels nearly doubling; with 27 notables (PhenomTheMoose's and Coosco's new sets) the counter-hit and damage-per-press edges hold for 26; the winner-vs-loser recount over 1,355 complete sets keeps its order; blind predictions (68% of 1,182) no longer beat picking the higher-MR player (68%), though High-confidence calls still do.
 - sf6-meta-description.md: new line on the sub-1800 swing; the combo Drive Rush cancel, burnout, throw, damage-per-press, Space, predictions and notable-player lines updated (74 notables flagged).

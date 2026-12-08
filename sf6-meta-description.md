@@ -5,16 +5,14 @@
 This is the player I'd expect to win most of their sets over time, against many opponents and characters. It isn't the most exciting player in any one game. It's the player whose bad nights still look like wins.
 
 **Three labels (since 3-4 Dec 2026):**
-- **Set style:** how someone played one set (Aggressive, Balanced, Defensive or Fundamentalist). It moves from set to set.
-- **Player archetype:** pooled over 5+ sets on one character, measured against that character's average. The ten archetypes are Rushdown, Footsies Enjoyer, Space controller, Counter-puncher, Observer, Wall, Maniac, Zoner, Grappler and Balanced.
+- **Set style:** how someone played one set (Aggressive, Balanced, Defensive or Fundamentalist). It moves from set to set. Since 8 Dec 2026 (v2) it is built from choices only: aggression (pressing on defense, Drive Rush pressure, jumps against the character) and fundamentals (few whiffs per press, anti-air rate); it no longer uses counter hits, which mostly recorded who won (obs-0065).
+- **Player archetype:** pooled over 10+ sets on one character, measured against that character's average and the player's MR band (v2, 8 Dec 2026). The archetypes are Rushdown and Observer (two ends of one axis), Counter-puncher and Wall (two ends of another), Maniac, Footsies Enjoyer, Space controller, Zoner, Grappler (command-grab characters) or Throw-heavy, and Balanced. A player between two shows as "A / B".
 - **Style labels (4 Dec):** names for pairs of spectra when both lean clearly (e.g. Herder, Converter, Gun-shy); see the table below.
 
-**Expected player archetype:** **Footsies Enjoyer**, or **Balanced** with a lean that fits the character (a grappler leans Grappler, a zoner leans Zoner).
-- The five Footsies Enjoyer pools won 72 of 88 sets (82%), the best record of any archetype.
-- Counter-punchers come next (23 of 31, 74%). Balanced pools won 57% (152 of 265).
-- Only 42 pools exist so far (players with 5+ sets on one character), and players who play that many reviewed sets tend to be the stronger ones, so these records are hints.
+**Expected player archetype:** no single one. With v2, archetypes with 4+ players win 60-72% of their sets: Observer and Space controller 72%, Counter-puncher 70%, Balanced 65%, Wall 63%, Throw-heavy 62%, Maniac 60%. Zoner (84%) and Footsies Enjoyer (73%) have two players each. The consistent winner is **not a Maniac**: taking more risk than players at the same MR has the lowest record.
+- Only 52 players have 10+ sets on one character, and they are mostly the stronger ones, so these records are hints. Space controller and Counter-puncher still lean on measures that come with winning (holding the screen, counter hits).
 
-**Expected set style in most sets:** **Fundamentalist**. It wins 73% of its player-sets (201 of 275), against 52% for Aggressive (206 of 400), 49% for Balanced (231 of 470) and 25% for Defensive (69 of 271). Confidence in a read would be **High** after a couple of sets, because the signs stay the same from set to set.
+**Expected set style in most sets:** **Fundamentalist** (few whiffs, anti-airs, middling aggression). In ranked it wins 69% of its player-sets (222 of 322), against 52% for Aggressive (358 of 687), 47% for Balanced (345 of 739) and 42% for Defensive (255 of 612). At 2000+ every style wins more and **Defensive** wins 56%: waiting pays at the top, not below 2000 (23-37%).
 
 ### Spectra (1-5)
 Since 3 Dec 2026, every spectrum except Composure, Adaptability and Variety is scored against the player's character (a Cammy's jumps against other Cammys'). Those three describe one set, so they don't go into a player's profile. Figures are winner vs loser of the same set (711 complete sets, winner higher in X% of sets with a difference). Leaving .shog's sets out changes them by a point or two.
@@ -77,14 +75,8 @@ Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets 
 
 ### What the data says so far
 From 711 complete reviewed sets (winner vs loser of the same set, unweighted, as of 3 Dec 2026, after the spectra v2 recalibration). Earlier counts: 709 earlier on 3 Dec, 588 on 2 Dec, 400 on 29 Nov, 341 on 28 Nov, 215 on 26 Nov, and earlier versions were MR-weighted at 122 sets. 559 of the 711 sets don't include .shog, and the figures without them move by a point or two at most.
-- **Set styles:** Fundamentalist wins 73% of its player-sets (201 of 275), Aggressive 52% (206 of 400), Balanced 49% (231 of 470), Defensive 25% (69 of 271). Most reads are the recalibrated generated ones (obs-0038); hand-written reads that say Footsies Enjoyer count as Fundamentalist. "Defensive" mostly labels a player who got run over in that set.
-- **Player archetypes** (42 pools of 5+ sets on one character):
-  - Footsies Enjoyer won 82% (72 of 88, 5 pools).
-  - Counter-puncher 74% (23 of 31).
-  - Grappler 67%.
-  - Zoner, Space controller, Rushdown and Maniac 61-62%.
-  - Observer 58%, Balanced 57%.
-  - Small pools, and players with that many sets are mostly the stronger ones.
+- **Set styles** (v2, ranked, 2,368 decided player-sets, 8 Dec 2026): Fundamentalist 69%, Aggressive 52%, Balanced 47%, Defensive 42%. Generated reads alone: 44-66%. Before v2, Fundamentalist (counter hits) won 73% and Defensive 25%, because the style recorded the result (obs-0065).
+- **Player archetypes** (v2, 52 players with 10+ sets on one character): Zoner 84% (2 players), Footsies Enjoyer 73% (2), Observer 72%, Space controller 72%, Counter-puncher 70%, Rushdown 68%, Balanced 65%, Wall 63%, Throw-heavy 62%, Maniac 60%. Players with that many sets are mostly the stronger ones.
 - **Clearest differences:**
 
   | Measure | Winner higher in |
