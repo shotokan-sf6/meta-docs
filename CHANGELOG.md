@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-08 (thanks)
+- README: a thank-you note from .shog (AZFGC training partners, Newbie Fight Club beta testers, E.X. Dojo).
+
 ## 2026-12-08 (obs-0065, archetypes v2)
 - obs-0065: the old set styles mostly recorded who won (Fundamentalist was built on counter hits; Defensive won 20%), and player archetypes flipped between halves of a player's sets; v2 measures choices against the character and the MR band, needs 10+ sets, and shows a close second as "A / B". Below 1600 players Drive Impact, whiff and press on defense more than others on their character; 2000+ players jump and gamble less.
 - sf6-meta-description.md: set style and player archetype definitions rewritten for v2; expected archetype and set style, and the data lines, recounted.

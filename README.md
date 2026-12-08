@@ -11,3 +11,9 @@ Written findings from the SHOTOKAN replay database: what separates players who w
 The numbers come from `sf6.db`, built by the review tools in [shotokan-sf6/tools](https://github.com/shotokan-sf6/tools). The site at [shotokan-sf6/web](https://github.com/shotokan-sf6/web) shows the same findings on its traits page.
 
 History: this file lived in shotokan-sf6/tools until 2026-11-24 (last there at 084b10b); see that repo's log for earlier versions.
+
+## Thanks
+A note from .shog, who made SHOTOKAN:
+- My training partners in the AZFGC (Arizona FGC).
+- The Newbie Fight Club players, for helping beta test SHOTOKAN.
+- E.X. Dojo, for data gathering, discussion and training.
