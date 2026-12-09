@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-09 (obs-0066, top Blankas and recount)
+- obs-0066: two notable Japanese Blankas (Shigematsu, ACQUA) hardly use Blanka Ball in neutral, play mid range with buttons and use 3HP from far as a read; Blanka's neutral 3HP nets more at 1800+ (+603 a press) than below Master (+355). With 29 notables the damage-per-press edge holds for 28 and the counter-hit edge for 27; the winner-vs-loser recount over 1,479 complete sets keeps its shares; blind predictions 68% of 1,310, the same as the higher-MR pick.
+- sf6-meta-description.md: new Blanka line; notable-player, Space, combo Drive Rush cancel, burnout, throw and prediction lines recounted (76 notables flagged).
+
 ## 2026-12-08 (thanks)
 - README: a thank-you note from .shog (AZFGC training partners, Newbie Fight Club beta testers, E.X. Dojo).
 
