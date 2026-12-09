@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-09 (obs-0067, top Elenas and Schmiddy)
+- obs-0067: the notable and 1,900+ Elenas play mid range and use OD Lynx Song from far; a 1,560 MR Elena (45 Full-reviewed sets) matches them on punishes and counter hits but takes 16% of damage from own whiffs (theirs 7%), anti-airs 23% (36%) and finishes 72% of lethals (87%). Winner-vs-loser recount over 1,521 complete sets holds (damage per press 86%).
+- sf6-meta-description.md: new Elena line.
+
 ## 2026-12-09 (obs-0066, top Blankas and recount)
 - obs-0066: two notable Japanese Blankas (Shigematsu, ACQUA) hardly use Blanka Ball in neutral, play mid range with buttons and use 3HP from far as a read; Blanka's neutral 3HP nets more at 1800+ (+603 a press) than below Master (+355). With 29 notables the damage-per-press edge holds for 28 and the counter-hit edge for 27; the winner-vs-loser recount over 1,479 complete sets keeps its shares; blind predictions 68% of 1,310, the same as the higher-MR pick.
 - sf6-meta-description.md: new Blanka line; notable-player, Space, combo Drive Rush cancel, burnout, throw and prediction lines recounted (76 notables flagged).
