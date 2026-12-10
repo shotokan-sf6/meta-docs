@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-10 (notables from Buckler rankings)
+- sf6-meta-description.md: notable players are now everyone in Buckler's Master top 500 or a character's top 20 (240 flagged, was 76). Per-notable recount: still 29 with 5+ sets against non-notables (sets between two notables drop out); counter hits 28 of 29, damage per press 28, combo Drive Rush cancels 24, anti-airs 19, perfect parries 19. Winner-vs-loser recount over 1,534 complete sets unchanged (damage per press 86%). No new observation.
+
 ## 2026-12-09 (obs-0067, top Elenas and Schmiddy)
 - obs-0067: the notable and 1,900+ Elenas play mid range and use OD Lynx Song from far; a 1,560 MR Elena (45 Full-reviewed sets) matches them on punishes and counter hits but takes 16% of damage from own whiffs (theirs 7%), anti-airs 23% (36%) and finishes 72% of lethals (87%). Winner-vs-loser recount over 1,521 complete sets holds (damage per press 86%).
 - sf6-meta-description.md: new Elena line.
