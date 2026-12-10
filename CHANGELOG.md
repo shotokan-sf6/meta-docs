@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-10 (three thin-character notables added)
+- sf6-meta-description.md: 72 sets of JBJB (Rashid), Hamad (E. Honda) and Lazyboredom (Marisa) added; 254 notables flagged. Per-notable recount: 32 with 5+ sets against non-notables; counter hits 31 of 32, damage per press 31, cornering 30, combo Drive Rush cancels 26, throws 24, anti-airs 22, perfect parries 23; same exceptions as before. Winner-vs-loser recount over 1,596 complete sets unchanged (damage per press 86%). No new observation.
+
 ## 2026-12-10 (notables from Buckler rankings)
 - sf6-meta-description.md: notable players are now everyone in Buckler's Master top 500 or a character's top 20 (240 flagged, was 76). Per-notable recount: still 29 with 5+ sets against non-notables (sets between two notables drop out); counter hits 28 of 29, damage per press 28, combo Drive Rush cancels 24, anti-airs 19, perfect parries 19. Winner-vs-loser recount over 1,534 complete sets unchanged (damage per press 86%). No new observation.
 
