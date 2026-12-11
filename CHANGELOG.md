@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-10 (won vs lost sets by MR band)
+- New observation obs-0069: the stats that swing between won and lost sets at every MR band (corner time, combo Drive Rush cancels, damage per press, whiff punishes, own jumps anti-aired, anti-air consistency, net damage per Drive Impact) and the ones that don't.
+- sf6-meta-description.md: a line on it under What the data says so far.
+
 ## 2026-12-10 (punish windows fixed)
 - New observation obs-0068: the analyzer missed punishes that hit on a DP's landing. After recomputing every game, blocked DPs are punished 76% of the time (was 6%), all close windows 71% (was 52%).
 - sf6-meta-description.md: close block punishes for set winners vs losers recounted, 74% against 68% (was 56% against 48%).
