@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-10 (punish windows fixed)
+- New observation obs-0068: the analyzer missed punishes that hit on a DP's landing. After recomputing every game, blocked DPs are punished 76% of the time (was 6%), all close windows 71% (was 52%).
+- sf6-meta-description.md: close block punishes for set winners vs losers recounted, 74% against 68% (was 56% against 48%).
+
 ## 2026-12-10 (three thin-character notables added)
 - sf6-meta-description.md: 72 sets of JBJB (Rashid), Hamad (E. Honda) and Lazyboredom (Marisa) added; 254 notables flagged. Per-notable recount: 32 with 5+ sets against non-notables; counter hits 31 of 32, damage per press 31, cornering 30, combo Drive Rush cancels 26, throws 24, anti-airs 22, perfect parries 23; same exceptions as before. Winner-vs-loser recount over 1,596 complete sets unchanged (damage per press 86%). No new observation.
 

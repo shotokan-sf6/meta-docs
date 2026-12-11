@@ -49,7 +49,7 @@ Per game, winner vs loser over 711 sets unless marked; "%" is the share of sets 
   - Punish counters: 0.83 vs 0.45 a game, 69%.
   - Counter hits: 5.53 vs 4.23, 74%.
   - Whiff punishes: 54% of chances converted against 39%, 65%.
-  - Close block punishes: 56% against 48%.
+  - Close block punishes: 74% against 68% (recounted 10 Dec after the analyzer fix in obs-0068; it was 56% against 48% when punishes on a DP's landing weren't counted). Winners punish more often, but the bigger gap is the size of the punish.
 - **Anti-airs:** close to every jump in their reach, and opponents learn to stop jumping by game 2.
   - Across sets it separates less than expected: 1.18 vs 0.95 a game (60%); 41% vs 36% of free jump-ins (54%). It depends on how much the matchup jumps.
   - In a matchup built on jumps it can decide the set: Cheez's Juri landed 33 Tensenrin anti-airs to the opponents' 9 over ten sets.
