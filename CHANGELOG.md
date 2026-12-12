@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-12 (name scrub)
+- Replaced the player's real name with "shog" everywhere in the repo (comments, docs, changelog).
+
 ## 2026-12-12 (Blanka-chan doll oki)
 - New observation obs-0071: doll setups, now tracked from the projectile log, are most of Blanka's oki and pay about +500 a setup while oki button presses net negative. sf6-meta-description: new Blanka bullet.
 
