@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-12 (whiff punishes without throws)
+- New observation obs-0070: whiff punishes count ground normals only; whiffed throw techs punished (shimmy punishes) as their own stat, a gap from ≤1600 (0.07 a round) to 1601-1799 (0.19). sf6-meta-description: new MR-band bullet; older whiff numbers marked as including throws.
+
 ## 2026-12-10 (won vs lost sets by MR band)
 - New observation obs-0069: the stats that swing between won and lost sets at every MR band (corner time, combo Drive Rush cancels, damage per press, whiff punishes, own jumps anti-aired, anti-air consistency, net damage per Drive Impact) and the ones that don't.
 - sf6-meta-description.md: a line on it under What the data says so far.
