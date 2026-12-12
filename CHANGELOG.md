@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-12 (Blanka-chan doll oki)
+- New observation obs-0071: doll setups, now tracked from the projectile log, are most of Blanka's oki and pay about +500 a setup while oki button presses net negative. sf6-meta-description: new Blanka bullet.
+
 ## 2026-12-12 (whiff punishes without throws)
 - New observation obs-0070: whiff punishes count ground normals only; whiffed throw techs punished (shimmy punishes) as their own stat, a gap from ≤1600 (0.07 a round) to 1601-1799 (0.19). sf6-meta-description: new MR-band bullet; older whiff numbers marked as including throws.
 
