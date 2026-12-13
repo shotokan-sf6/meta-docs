@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-13 (obs-0074)
+- obs-0074: neutral presses split into pokes, lights and cancellable normals; revises obs-0073.
+
 ## 2026-12-13 (obs-0073)
 - obs-0073: pokes (net damage per poke, hit and got-hit shares) separate set winners; pressure-string frame-trap share doesn't (with the medium-reach rule).
 
