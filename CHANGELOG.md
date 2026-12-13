@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-13 (pressing into plus, oki strings)
+- New observation obs-0072 from the new after-block and oki-string measurements: getting hit when pressing into plus falls with MR and separates winners, pressing into plus itself doesn't; the oki frame-trap share doesn't decide sets, damage per oki string does. sf6-meta-description: new bullet.
+
 ## 2026-12-12 (name scrub)
 - Replaced the player's real name with "shog" everywhere in the repo (comments, docs, changelog).
 
