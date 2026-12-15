@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-14 (obs-0075)
+- obs-0075: perfect parries of fireballs flagged from the contact code; notables parry and perfect parry fireballs far more often, but it barely separates set winners. Meta description updated.
+
 ## 2026-12-13 (obs-0074)
 - obs-0074: neutral presses split into pokes, lights and cancellable normals; revises obs-0073.
 
