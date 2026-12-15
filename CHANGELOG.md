@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-15 (obs-0076)
+- obs-0076: reversal economy per wake-up separates set winners and notables; corrections from two throw-counting fixes (whiffed throw techs, teched throws). Meta description: shimmy-punish numbers corrected, new reversal economy bullet.
+
 ## 2026-12-14 (obs-0075)
 - obs-0075: perfect parries of fireballs flagged from the contact code; notables parry and perfect parry fireballs far more often, but it barely separates set winners. Meta description updated.
 
