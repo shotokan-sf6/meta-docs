@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-16 (obs-0077, obs-0078)
+- obs-0077: round starts (first hit in the first 5 s, opening exchange value, corner carry, stopping a repeated opener); the opening exchange's value and corner carry separate set winners and notables more than landing first does.
+- obs-0078: jump-ins split by what came right before them; winners anti-air jumps out of their own pressure better, notables anti-air oki and wake-up jumps far better than their opponents. Meta description: new round-start and jump-context bullets, anti-air sub-bullet, a round-start paragraph in Part 2's neutral section.
+
 ## 2026-12-15 (obs-0076)
 - obs-0076: reversal economy per wake-up separates set winners and notables; corrections from two throw-counting fixes (whiffed throw techs, teched throws). Meta description: shimmy-punish numbers corrected, new reversal economy bullet.
 
