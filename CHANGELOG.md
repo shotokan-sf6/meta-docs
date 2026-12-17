@@ -2,6 +2,20 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-17 (obs-0079 to obs-0082)
+- obs-0079: the reworked spectra (Composure, Adaptability and Variety dropped; Drive spending and Poke volume added; new Temperament ends; Tick-thrower / Judoka / Turn-Stealer / Turn-Taker and Observant / Passive / Button taker / Volume presser labels; archetype confidence). Visible spectra describe players rather than pick set winners. Respects minus, Throws, Grounded and Reactive rise with MR and mark notables. Archetype records are all 60-70%, and the Fundamentalist set-style edge has narrowed.
+- obs-0080: light confirms. Counter-hit lights confirmed separate notables from 1800+ non-notables; the punish-counter confirm is learned by 1601 MR.
+- obs-0081: 2MK~Drive Rush per set. The winner's cancels combo more, but the combo rate is about half at every band.
+- obs-0082: corrections from the 16-17 Dec fixes:
+  - counter hits and punish counters count only on flagged captures;
+  - Drive Impact armor no longer counts as getting hit;
+  - close and mid punish windows re-measured, with mid rates counting stand-still windows only;
+  - arc specials out of the anti-air rates (obs-0078 recounted);
+  - sub-3-bar Drive Rush cancels are no longer raw Drive Rushes;
+  - the Drive Rush / Impact checked lens;
+  - route libraries rebuilt (lethal conversion).
+- Meta description: Part 1 rewritten for the new spectra, ends and style labels (old spectrum and label names gone), with new archetype records and confidence, set-style records, and every winner-vs-loser number from the 17 Dec recount (2,292 decided sets). Also new bullets for light confirms, 2MK~Drive Rush and level markers, the notable counts recounted (38 notables), the predictions recount, and Part 2's Drive economy and adaptation paragraphs reworded without the dropped spectra.
+
 ## 2026-12-16 (obs-0077, obs-0078)
 - obs-0077: round starts (first hit in the first 5 s, opening exchange value, corner carry, stopping a repeated opener); the opening exchange's value and corner carry separate set winners and notables more than landing first does.
 - obs-0078: jump-ins split by what came right before them; winners anti-air jumps out of their own pressure better, notables anti-air oki and wake-up jumps far better than their opponents. Meta description: new round-start and jump-context bullets, anti-air sub-bullet, a round-start paragraph in Part 2's neutral section.
