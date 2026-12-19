@@ -2,6 +2,15 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-18 (obs-0083)
+- obs-0083: corrections from the 18 Dec fixes:
+  - whiff-punish chances include every punished 15-frame whiff, with a learned reach for whiffers without a box library; rates rise at every band and the band gap shrinks to a step to notables;
+  - whiffs counted rise after the split-move fix;
+  - punish windows counted with movement (mid +4.6%, none punished; close unchanged);
+  - Sagat / Honda / Terry label fixes and Kimberly spray cans, with no visible pooled shift;
+  - rekka stop points as a new measure (hints).
+- Meta description: whiff-punish definition and numbers, the obs-0070 band rates recounted, per-notable consistency from the 18 Dec recount (39 notables), mid punish with movement, new corrections bullet.
+
 ## 2026-12-17 (obs-0079 to obs-0082)
 - obs-0079: the reworked spectra (Composure, Adaptability and Variety dropped; Drive spending and Poke volume added; new Temperament ends; Tick-thrower / Judoka / Turn-Stealer / Turn-Taker and Observant / Passive / Button taker / Volume presser labels; archetype confidence). Visible spectra describe players rather than pick set winners. Respects minus, Throws, Grounded and Reactive rise with MR and mark notables. Archetype records are all 60-70%, and the Fundamentalist set-style edge has narrowed.
 - obs-0080: light confirms. Counter-hit lights confirmed separate notables from 1800+ non-notables; the punish-counter confirm is learned by 1601 MR.
