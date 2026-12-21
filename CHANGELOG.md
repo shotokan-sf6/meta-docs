@@ -2,6 +2,11 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-20 (obs-0084, obs-0085)
+- obs-0084: the 17 Dec patch didn't change what wins (455 post-patch sets); corrections from the 19-20 Dec fixes (reversal lens split, "block punishes" wording, throw damage in press outcomes, patch-era routes).
+- obs-0085: round win chance from the game state; what the corner, Drive, burnout and score are worth in health; stronger players beat their states.
+- sf6-meta-description: "block punishes" wording with definition, ranged windows internal, reversal lens split, corner value and win-chance bullets.
+
 ## 2026-12-18 (obs-0083)
 - obs-0083: corrections from the 18 Dec fixes:
   - whiff-punish chances include every punished 15-frame whiff, with a learned reach for whiffers without a box library; rates rise at every band and the band gap shrinks to a step to notables;
