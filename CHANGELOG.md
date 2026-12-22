@@ -2,6 +2,11 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-22 (obs-0086, obs-0087)
+- obs-0086: Drive Impact by context (combo, answer, wake-up, committed move, cold read; reads vs likely reactions). Winners throw about as many but theirs land (read Drive Impacts 59.9% vs 42.7%), and they take more near-free chances on a burnt-out opponent (24.0% vs 13.1%). Players at 1600 MR or below throw two to three times as many, from every context, without it deciding sets.
+- obs-0087: oki with real timing (first press active within 12 frames of the wake-up; meaty verdicts). The winner's oki edge holds; meaty share doesn't separate winners, and meaty is the safest timing. Corrections: wake-ups not pressed on, reversal economy rescored, defender-aware safe jumps; patch watch on whiff punishes.
+- sf6-meta-description: Drive Impact context and near-free bullets, oki timing, safe jumps by band, 22 Dec corrections, clearest-differences table rows, burnout and "What wins" lines.
+
 ## 2026-12-20 (obs-0084, obs-0085)
 - obs-0084: the 17 Dec patch didn't change what wins (455 post-patch sets); corrections from the 19-20 Dec fixes (reversal lens split, "block punishes" wording, throw damage in press outcomes, patch-era routes).
 - obs-0085: round win chance from the game state; what the corner, Drive, burnout and score are worth in health; stronger players beat their states.
