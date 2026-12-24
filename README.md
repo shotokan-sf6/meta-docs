@@ -16,4 +16,5 @@ History: this file lived in shotokan-sf6/tools until 2026-11-24 (last there at 0
 A note from .shog, who made SHOTOKAN:
 - My training partners in the AZFGC (Arizona FGC).
 - The Newbie Fight Club players, for helping beta test SHOTOKAN.
+- Satorha, Schmiddy, DoYouWannaTaste, Cheez and Exous, for their feedback and help testing SHOTOKAN.
 - E.X. Dojo, for data gathering, discussion and training.
