@@ -4,6 +4,7 @@ Notable changes to the meta docs, newest first. Every push adds its changes here
 
 ## 2026-12-24 (README thanks)
 - README: thanks to Satorha, Schmiddy, DoYouWannaTaste, Cheez and Exous for their feedback and help testing SHOTOKAN.
+- README: one more thank-you, for technical support and resources.
 
 ## 2026-12-24 (obs-0088)
 - obs-0088: set winners spend more super and Drive, but only in the rounds they win; about a third of lost rounds end with three super bars unspent at every band; winners deal more of their damage from oki. Correction: burnouts average about 12 s, not 16-17. Patch watch on whiff punishes.
