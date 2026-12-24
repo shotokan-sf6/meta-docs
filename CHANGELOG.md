@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-24 (obs-0088)
+- obs-0088: set winners spend more super and Drive, but only in the rounds they win; about a third of lost rounds end with three super bars unspent at every band; winners deal more of their damage from oki. Correction: burnouts average about 12 s, not 16-17. Patch watch on whiff punishes.
+- sf6-meta-description: spending bullet and a super row in the clearest-differences table.
+
 ## 2026-12-22 (obs-0086, obs-0087)
 - obs-0086: Drive Impact by context (combo, answer, wake-up, committed move, cold read; reads vs likely reactions). Winners throw about as many but theirs land (read Drive Impacts 59.9% vs 42.7%), and they take more near-free chances on a burnt-out opponent (24.0% vs 13.1%). Players at 1600 MR or below throw two to three times as many, from every context, without it deciding sets.
 - obs-0087: oki with real timing (first press active within 12 frames of the wake-up; meaty verdicts). The winner's oki edge holds; meaty share doesn't separate winners, and meaty is the safest timing. Corrections: wake-ups not pressed on, reversal economy rescored, defender-aware safe jumps; patch watch on whiff punishes.
