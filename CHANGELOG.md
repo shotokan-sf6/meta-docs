@@ -5,6 +5,7 @@ Notable changes to the meta docs, newest first. Every push adds its changes here
 ## 2026-12-26 (obs-0089)
 - obs-0089: the set winner lands more throws at every MR band, 1400-1699 included (revises obs-0056); for notables a steady anti-air rate goes with winning (a hint in the lower bands). Corrections to obs-0079: the style labels that respect minus no longer win more in the newer sets (very likely the lower-MR sample, not the patch), and Wall pools win 46% of their sets where every other archetype wins 60-70%. Patch watch with about 1,600 post-patch sets.
 - sf6-meta-description: archetype records recounted, the Turn-Taker / Judoka line, throws by band, a new anti-air consistency and low-MR bullet.
+- obs-0089: says why the throws table counts 659 of the 748 decided sets at 1400-1699 (level sets are left out).
 
 ## 2026-12-24 (README thanks)
 - README: thanks to Satorha, Schmiddy, DoYouWannaTaste, Cheez and Exous for their feedback and help testing SHOTOKAN.
