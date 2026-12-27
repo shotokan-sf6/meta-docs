@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-27 (obs-0090)
+- obs-0090: two whiff counting fixes. Pokes whiff 24-28% of the time, not 28-32%; net damage per poke and not getting hit still separate winners (revises obs-0073 and obs-0074). Whiff-punish rates: 1800+ 38%, notables 43%. The underdog out-punishes whiffs in 60% of upsets, not 74% (revises obs-0055, 0056, 0069, 0070, 0083 and 0089).
+- sf6-meta-description: the whiff and whiff-punish numbers above.
+
 ## 2026-12-26 (obs-0089)
 - obs-0089: the set winner lands more throws at every MR band, 1400-1699 included (revises obs-0056); for notables a steady anti-air rate goes with winning (a hint in the lower bands). Corrections to obs-0079: the style labels that respect minus no longer win more in the newer sets (very likely the lower-MR sample, not the patch), and Wall pools win 46% of their sets where every other archetype wins 60-70%. Patch watch with about 1,600 post-patch sets.
 - sf6-meta-description: archetype records recounted, the Turn-Taker / Judoka line, throws by band, a new anti-air consistency and low-MR bullet.
