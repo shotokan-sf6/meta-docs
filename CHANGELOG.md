@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-28 (obs-0091)
+- obs-0091: recount on 4,840 decided sets. Upsets recounted on 484 (58 before): they look like ordinary wins, and the favourite's anti-air falls from 47% to 36%, not 44% to 29% (revises obs-0055). A steady anti-air rate goes with winning below 1800 too. Corrections: blind predictions match the higher-MR pick and don't beat it (obs-0064), Defensive is the lowest set style at 2000+ too, lethal conversion is 60 / 71 / 76 / 80% by band (obs-0048), Wall pools at 51%, two damage lenses counted differently since 26 December.
+- sf6-meta-description: those numbers, the upsets section, the predictions line and the archetype records.
+
 ## 2026-12-28 (obs-0066 corrected)
 - obs-0066: the neutral Blanka Ball counts for the two lower-ranked players recounted by move id (1.10 and 1.05 a round); the finding holds.
 - sf6-meta-description: the same Blanka Ball counts.
