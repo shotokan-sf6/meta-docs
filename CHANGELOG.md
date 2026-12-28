@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-28 (obs-0066 corrected)
+- obs-0066: the neutral Blanka Ball counts for the two lower-ranked players recounted by move id (1.10 and 1.05 a round); the finding holds.
+- sf6-meta-description: the same Blanka Ball counts.
+
 ## 2026-12-27 (obs-0090)
 - obs-0090: two whiff counting fixes. Pokes whiff 24-28% of the time, not 28-32%; net damage per poke and not getting hit still separate winners (revises obs-0073 and obs-0074). Whiff-punish rates: 1800+ 38%, notables 43%. The underdog out-punishes whiffs in 60% of upsets, not 74% (revises obs-0055, 0056, 0069, 0070, 0083 and 0089).
 - sf6-meta-description: the whiff and whiff-punish numbers above.
