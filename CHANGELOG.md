@@ -2,6 +2,9 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-28 (obs-0091: lethal rates corrected)
+- obs-0091 and sf6-meta-description: lethal conversion is 59 / 72 / 75 / 80% by band after a fix to the lethal check and rebuilt route files (T-285). The conclusions stand.
+
 ## 2026-12-28 (obs-0091)
 - obs-0091: recount on 4,840 decided sets. Upsets recounted on 484 (58 before): they look like ordinary wins, and the favourite's anti-air falls from 47% to 36%, not 44% to 29% (revises obs-0055). A steady anti-air rate goes with winning below 1800 too. Corrections: blind predictions match the higher-MR pick and don't beat it (obs-0064), Defensive is the lowest set style at 2000+ too, lethal conversion is 60 / 71 / 76 / 80% by band (obs-0048), Wall pools at 51%, two damage lenses counted differently since 26 December.
 - sf6-meta-description: those numbers, the upsets section, the predictions line and the archetype records.
