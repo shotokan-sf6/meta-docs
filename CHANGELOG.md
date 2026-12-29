@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-29 (obs-0092)
+- obs-0092: round win chance refitted on 33,884 rounds (17,603 before). Burnout costs about 3.9% of health on top of the empty gauge, not 2.1%; life leads, the corner (7.1%) and accuracy are practically unchanged (revises obs-0085, which now has a note).
+- sf6-meta-description: the round win chance numbers and the stronger-player line.
+
 ## 2026-12-28 (obs-0091: lethal rates corrected)
 - obs-0091 and sf6-meta-description: lethal conversion is 59 / 72 / 75 / 80% by band after a fix to the lethal check and rebuilt route files (T-285). The conclusions stand.
 
