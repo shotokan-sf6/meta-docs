@@ -2,6 +2,10 @@
 
 Notable changes to the meta docs, newest first. Every push adds its changes here.
 
+## 2026-12-30 (obs-0093)
+- obs-0093: whiff punishes recounted now that every character has a hitbox file. Set winners convert 31% of chances and losers 26% (42% and 36% before); the winner's edge is unchanged at 58% of sets. Players at 1600 or below convert clearly less than everyone above them, and between two of them the winner's edge is close to even (52% of 599). Revises obs-0083, 0089, 0090 and 0091, which have a note.
+- sf6-meta-description: every whiff-punish rate, the band line, the upset numbers and the notable count.
+
 ## 2026-12-29 (obs-0092)
 - obs-0092: round win chance refitted on 33,884 rounds (17,603 before). Burnout costs about 3.9% of health on top of the empty gauge, not 2.1%; life leads, the corner (7.1%) and accuracy are practically unchanged (revises obs-0085, which now has a note).
 - sf6-meta-description: the round win chance numbers and the stronger-player line.
